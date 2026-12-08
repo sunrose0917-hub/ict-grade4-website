@@ -1,0 +1,345 @@
+{
+ "id": 11,
+ "unit": "Unit 2: Digital Safety and Security Precautions",
+ "title": "Lesson 5: Digital Security",
+ "pages": "Booklet pp. 44-46",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "1. Strong passwords",
+   "points": [
+    "Use strong passwords for your accounts and devices (computer, smartphone). A strong password is **hard to guess**.",
+    "A strong password has **at least 8 characters**.",
+    "It mixes **letters** (big and small), **numbers** and **special symbols** (@ # $ %).",
+    "**Warning:** do **NOT** use personal information (your name, birthday or address). Hackers can guess it easily.",
+    "**Strong examples:** Ta@#9045, Mo5&re2i, Abg65@iu",
+    "Never use the **same password** for all your accounts.",
+    "A **Password Manager** helps you make and **save** hard passwords safely."
+   ]
+  },
+  {
+   "heading": "2. Antivirus software",
+   "points": [
+    "Install a **reliable** antivirus on your devices.",
+    "It **detects** viruses and harmful programs (**malware**).",
+    "It **fixes** files damaged by viruses.",
+    "It **stops** malware from getting into your system."
+   ]
+  },
+  {
+   "heading": "Digital security rules",
+   "points": [
+    "1. Use **strong, different** passwords for every account and device.",
+    "2. Install **trusted antivirus** software on all your devices.",
+    "3. Use **password manager** tools for safety."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Using your birthdate in your password is recommended because it is safe.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "A strong password consists of at least 8 characters with letters, numbers, and symbols.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "It is advised to use the exact same password for all online accounts.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Antivirus software detects malware threats and repairs corrupted files.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Password managers assist users in building and storing complex passwords.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "A strong password must contain at least 8 characters and include ...",
+   "choices": [
+    "Numbers only",
+    "Name and birthdate",
+    "Letters, numbers, and symbols",
+    "Address details"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Anti-Virus applications are utilized for ..................",
+   "choices": [
+    "Detecting malware and fixing files",
+    "Typing text reports",
+    "Creating spreadsheets",
+    "Browsing web pages"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Which of the following represents a strong password example?",
+   "choices": [
+    "12345678",
+    "ahmed2010",
+    "password",
+    "Ta@#9045"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Preventing unauthorized guessing of your account requires avoiding ........... in passwords.",
+   "choices": [
+    "Personal data",
+    "Special symbols",
+    "Random numbers",
+    "Capital letters"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To generate and save unique complex passwords safely, use a ......",
+   "choices": [
+    "Password Manager",
+    "Spreadsheet app",
+    "Drawing tool",
+    "Touchscreen"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "8 characters",
+    "Different",
+    "repair",
+    "Personal",
+    "Antivirus"
+   ],
+   "text": "A strong password must not be shorter than .................. in length.",
+   "answer": "8 characters"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "8 characters",
+    "Different",
+    "repair",
+    "Personal",
+    "Antivirus"
+   ],
+   "text": "Protecting multiple profiles requires assigning ........ passwords to each.",
+   "answer": "Different"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "8 characters",
+    "Different",
+    "repair",
+    "Personal",
+    "Antivirus"
+   ],
+   "text": "Users should avoid inserting .................. facts like home addresses in passwords.",
+   "answer": "Personal"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Strong passwords should resemble personal data like school names or phone numbers.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Antivirus applications function exclusively to erase games from tablets.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Including symbols such as @ or # strengthens password security.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Installing antivirus tools on your devices protects them against digital risks.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Dedicated password managers offer suggestions for creating safe credentials.",
+   "answer": true
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Which of the following is considered a weak password characteristic?",
+   "choices": [
+    "Including special symbols",
+    "Consisting of your name and birthdate",
+    "Exceeding 8 characters",
+    "Hard to guess"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Protecting smartphones and computers from malware requires installing .......",
+   "choices": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Anti-Virus"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Creating distinct passwords for different accounts prevents ..............",
+   "choices": [
+    "Breaching all accounts",
+    "Device startup",
+    "Slow internet",
+    "App updates"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "File corruption on electronic devices is frequently caused by exposure to .......",
+   "choices": [
+    "Security apps",
+    "Computer viruses",
+    "Strong passwords",
+    "Modern screens"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Strong passwords include numbers, letters, and special symbols such as .......",
+   "choices": [
+    "& and @",
+    "1 and 2",
+    "A and B",
+    "Letters only"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Guess",
+    "security",
+    "Symbols",
+    "Repair",
+    "Repeated"
+   ],
+   "text": "Always select passwords that strangers find difficult to ..................",
+   "answer": "Guess"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Guess",
+    "security",
+    "Symbols",
+    "Repair",
+    "Repeated"
+   ],
+   "text": "Antivirus programs work to ............ system files infected by malware.",
+   "answer": "Repair"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Guess",
+    "security",
+    "Symbols",
+    "Repair",
+    "Repeated"
+   ],
+   "text": "Excellent passwords incorporate numbers, letters, and special .........",
+   "answer": "Symbols"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Guess",
+    "security",
+    "Symbols",
+    "Repair",
+    "Repeated"
+   ],
+   "text": "Avoid using ...... passwords across social media and game accounts.",
+   "answer": "Repeated"
+  }
+ ],
+ "notes": [
+  "Model 2 Q3 may have a hidden 5th item (unused 'security'); not included.",
+  "No weekly assessment questions cover this lesson.",
+  "Approved by teacher message 'نكمل الدرس التالي' (continue to next lesson)."
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "id": 12,
+ "unit": "Unit 2: Digital Safety and Security Precautions",
+ "title": "Lesson 6: Applied Project",
+ "pages": "Booklet pp. 47-50",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "What is this lesson about?",
+   "points": [
+    "In earlier lessons we learned to search safely and browse responsibly.",
+    "Now we learn to **make and present digital reports** with office tools."
+   ]
+  },
+  {
+   "heading": "1. PowerPoint presentations",
+   "points": [
+    "**Function:** add **visual effects, text, pictures and audio effects** to your digital report.",
+    "**Benefit:** shows your research in an **engaging, exciting and fun** way.",
+    "Example: a slide show about digital safety. Each slide has text tips, photos and recorded audio."
+   ]
+  },
+  {
+   "heading": "2. Video chat",
+   "points": [
+    "**Function:** **instant, live** talking between people using a **camera** attached to or built into the device.",
+    "**Hardware:** laptops and smartphones have **built-in webcams**.",
+    "Example: a live video call with classmates to present your research topic and talk about it face to face."
+   ]
+  },
+  {
+   "heading": "3. Poster",
+   "points": [
+    "**Function:** a **picture-style** poster that shows a **summary** of your report.",
+    "A successful poster uses **suitable colors**.",
+    "It has **drawings, photos and clip art**.",
+    "It keeps **font size consistent**: main headings look the same, and sub-headings look the same.",
+    "Its text is **easy to read**.",
+    "Example: an A3 printed poster with a clear title, colorful safety pictures and short bullet points."
+   ]
+  },
+  {
+   "heading": "Golden rule",
+   "points": [
+    "Always **write your information sources** (cite references) when you present research."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Microsoft PowerPoint allows adding text, photos, and audio effects to reports.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Video chats require no built-in or attached camera peripherals.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Font size consistency between headings and subheadings makes a poster successful.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Digital reporting is strictly limited to handwriting without using office software.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Citing information sources is an unnecessary step when submitting projects.",
+   "answer": false
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The office application designed to present reports in an engaging slide layout is ......",
+   "choices": [
+    "Excel",
+    "Word",
+    "Antivirus",
+    "PowerPoint"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Instant visual and audio communication between users via smart devices relies on ........",
+   "choices": [
+    "Video Chat",
+    "Spreadsheets",
+    "Regular Mail",
+    "Scanners"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "When designing a promotional poster, ensure that written text is .....",
+   "choices": [
+    "Difficult to read",
+    "Easy to read",
+    "Free of images and colors",
+    "Extremely tiny"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Smartphones and laptops enable video chats because they include built-in ..",
+   "choices": [
+    "Printers",
+    "Cameras",
+    "Magnetometers",
+    "Paper sheets"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Ethical research conduct requires students to ..................",
+   "choices": [
+    "Hide author names",
+    "Document information sources",
+    "Alter facts without references",
+    "Delete citations"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Consistency",
+    "cite",
+    "Audio",
+    "Camera",
+    "PowerPoint"
+   ],
+   "text": "PowerPoint slide shows allow incorporating visual media and .................. effects.",
+   "answer": "Audio"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Consistency",
+    "cite",
+    "Audio",
+    "Camera",
+    "PowerPoint"
+   ],
+   "text": "Video chatting requires a device equipped with a functional ..............",
+   "answer": "Camera"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Consistency",
+    "cite",
+    "Audio",
+    "Camera",
+    "PowerPoint"
+   ],
+   "text": "Designing posters requires maintaining font size ......... across headings.",
+   "answer": "Consistency"
+  },
+  {
+   "id": "b1-q3-4",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Consistency",
+    "cite",
+    "Audio",
+    "Camera",
+    "PowerPoint"
+   ],
+   "text": "Presenting digital reports interactively is best achieved using .................. software.",
+   "answer": "PowerPoint"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Laptops and mobile phones enable video chats due to integrated cameras.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Successful posters feature mismatched colors and illegible typography.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "You can incorporate clip art, drawings, and photos when building posters.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Microsoft PowerPoint is an unsuitable application for interactive presentations.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Scientific integrity requires listing all research sources and references.",
+   "answer": true
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "A digital communication medium allowing real-time video interaction is ...........",
+   "choices": [
+    "Paper mail",
+    "Ground radar",
+    "Printer",
+    "Video Chat"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Ensuring poster clarity for viewers requires selecting matching colors and fonts that are ..................",
+   "choices": [
+    "Easy to read",
+    "Confusing and blurred",
+    "Tiny",
+    "Invisible"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Creating presentations in PowerPoint allows adding transition effects and ..................",
+   "choices": [
+    "System shutdown",
+    "Audio effects and pictures",
+    "File deletion",
+    "Screen muting"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Digital reports can be presented using posters, slide shows, or .......",
+   "choices": [
+    "Video chats",
+    "Closing web browsers",
+    "Formatting hard drives",
+    "Uninstalling Windows"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Citing sources and references ensures your digital report is ............",
+   "choices": [
+    "Harmful",
+    "Trustworthy and accurate",
+    "Infected with viruses",
+    "Rejected"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Sources",
+    "pictures",
+    "Engaging",
+    "Poster",
+    "Video"
+   ],
+   "text": "An advertising poster used for displaying report summaries is called a ...................",
+   "answer": "Poster"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Sources",
+    "pictures",
+    "Engaging",
+    "Poster",
+    "Video"
+   ],
+   "text": "Applying animations in PowerPoint makes report presentation .................. and fun.",
+   "answer": "Engaging"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Sources",
+    "pictures",
+    "Engaging",
+    "Poster",
+    "Video"
+   ],
+   "text": "Seeing and talking to peers instantly over the internet is done via .................. chat.",
+   "answer": "Video"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Sources",
+    "pictures",
+    "Engaging",
+    "Poster",
+    "Video"
+   ],
+   "text": "Enhancing report quality involves supporting text with relevant .................. and clip art.",
+   "answer": "pictures"
+  },
+  {
+   "id": "b2-q3-5",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Sources",
+    "pictures",
+    "Engaging",
+    "Poster",
+    "Video"
+   ],
+   "text": "Digital ethics mandate citing all references and .......... used in your ...",
+   "answer": "Sources"
+  }
+ ],
+ "notes": [
+  "Model 2 Q3 item 5 clipped at sentence end; blank readable; included.",
+  "No weekly assessment questions cover this lesson.",
+  "Approved by teacher message 'استكمل الدرس التالي' (continue)."
+ ]
+}

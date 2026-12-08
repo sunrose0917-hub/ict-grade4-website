@@ -1,0 +1,417 @@
+{
+ "id": 9,
+ "unit": "Unit 2: Digital Safety and Security Precautions",
+ "title": "Lesson 3: Search Processes on the Internet",
+ "pages": "Booklet pp. 36-39; Weekly Assessment Week 10",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "1. Searching safely",
+   "points": [
+    "**Security alerts:** use browsers that warn you if a website is **unsafe** or an app download is **risky**.",
+    "**Handling warnings:** if a warning appears, **talk to your teacher or a family member**. Don't visit that site again.",
+    "Example: the browser shows \"Dangerous Site Ahead\". Close the tab and tell your teacher.",
+    "**Kid-friendly browsers:** search engines made for children. They show **age-appropriate** content, have **parental controls**, and give **safety tips**.",
+    "**Filter feature:** turn on **filters** when watching videos. They block **inappropriate** videos."
+   ]
+  },
+  {
+   "heading": "2. Searching smartly",
+   "points": [
+    "**Search by image:** click the **camera** button and upload a picture instead of typing. Example: upload a photo of a pyramid to find its name, place and history.",
+    "**Plus (+):** put it before a word to **force** the search to include it. Example: Ecology +Egypt gives results that all contain \"Egypt\".",
+    "**Minus (-):** put it before a word to **leave it out**. Example: Jaguar -car shows the animal, not the cars.",
+    "**Quotation marks (\" \"):** put a phrase inside them to find the **exact** phrase in the same order. Example: \"Egyptian Antiquities\" gives pages with that exact sentence."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Kid-friendly search engines help display age-appropriate content.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Adding a (+) sign before a word causes search engines to ignore it completely.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Search filters help users avoid viewing inappropriate video content.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "If a security warning appears on a website, you should keep browsing it.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Enclosing search terms in quotation marks (\" \") retrieves exact matching phrases.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To exclude a specific word from search results, place the symbol .......... before it.",
+   "choices": [
+    "(+)",
+    "(\" \")",
+    "(-)",
+    "(*)"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To search for information using an image file instead of typing, click the ....... button.",
+   "choices": [
+    "Microphone",
+    "Printer",
+    "Screen",
+    "Camera"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Kid-friendly web browsers include built-in features for ..................",
+   "choices": [
+    "Parental control",
+    "Increasing storage",
+    "Deleting files",
+    "Muting speakers"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "When a browser displays a warning about an unsafe site, you should ........",
+   "choices": [
+    "Hide the warning",
+    "Download files",
+    "Share the link",
+    "Inform an adult and avoid the site"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To force a search engine to include a word it usually ignores, put the symbol .................. before it.",
+   "choices": [
+    "(-)",
+    "(+)",
+    "(#)",
+    "(@)"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Camera",
+    "harmful",
+    "Filters",
+    "Quotation",
+    "Minus (-)"
+   ],
+   "text": "You can upload an image to search for details using the ....... button.",
+   "answer": "Camera"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Camera",
+    "harmful",
+    "Filters",
+    "Quotation",
+    "Minus (-)"
+   ],
+   "text": "Blocking inappropriate video recommendations is managed through search ...................",
+   "answer": "Filters"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Camera",
+    "harmful",
+    "Filters",
+    "Quotation",
+    "Minus (-)"
+   ],
+   "text": "To find an exact phrase in search engines, put it between .................. marks.",
+   "answer": "Quotation"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Users can search the internet by uploading images instead of typing text.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "The (-) symbol forces search engines to include excluded words in results.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Informing teachers or parents upon receiving security warnings is a smart step.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Parental control applications provide safety advice and age-appropriate content for kids.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Quotation marks (\" \") are used to delete search history from browsers.",
+   "answer": false
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "To get search results that match your phrase exactly, place text inside ...............",
+   "choices": [
+    "Square brackets [ ]",
+    "Quotation marks \" \"",
+    "Plus signs ++",
+    "Minus signs --"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The feature that prevents inappropriate videos from appearing during browsing is ..................",
+   "choices": [
+    "Filters",
+    "Keyboards",
+    "Restart buttons",
+    "Memory chips"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The symbol used to ensure a specific word is included in search output is .............",
+   "choices": [
+    "(-)",
+    "(/)",
+    "(=)",
+    "(+)"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "If a security warning pops up when downloading an app, you should .",
+   "choices": [
+    "Complete download",
+    "Stop and avoid the site",
+    "Turn off monitor",
+    "Delete browser"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Children's search engines help display content tailored to the user's ..",
+   "choices": [
+    "Internet speed",
+    "Age",
+    "Screen size",
+    "Computer type"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Images",
+    "Parental",
+    "filters",
+    "Plus (+)",
+    "Exclude"
+   ],
+   "text": "Smart searching allows users to upload .................. instead of typing keywords.",
+   "answer": "Images"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Images",
+    "Parental",
+    "filters",
+    "Plus (+)",
+    "Exclude"
+   ],
+   "text": "Specialized children's browsers contain tools for .................. control.",
+   "answer": "Parental"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Images",
+    "Parental",
+    "filters",
+    "Plus (+)",
+    "Exclude"
+   ],
+   "text": "To include words usually skipped by search engines, add a ..... sign.",
+   "answer": "Plus (+)"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Images",
+    "Parental",
+    "filters",
+    "Plus (+)",
+    "Exclude"
+   ],
+   "text": "Use the minus (-) symbol when you want to ................. specific terms from results.",
+   "answer": "Exclude"
+  },
+  {
+   "id": "b2-q3-5",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Images",
+    "Parental",
+    "filters",
+    "Plus (+)",
+    "Exclude"
+   ],
+   "text": "Turning on search ………… ensures video results remain clean and suitable.",
+   "answer": "filters"
+  },
+  {
+   "id": "w10-t1-1",
+   "source": "Weekly Assessment - Week 10, First Test",
+   "type": "tf",
+   "text": "Safety browsers send alerts to users when they try to enter an unsafe site",
+   "answer": true
+  },
+  {
+   "id": "w10-t1-2",
+   "source": "Weekly Assessment - Week 10, First Test",
+   "type": "tf",
+   "text": "To get good search result, it is preferable to use accurate keywords",
+   "answer": true
+  },
+  {
+   "id": "w10-t2-1",
+   "source": "Weekly Assessment - Week 10, Second Test",
+   "type": "tf",
+   "text": "Specialized kids browsers display results for their age-appropriate",
+   "answer": true
+  },
+  {
+   "id": "w10-t2-2",
+   "source": "Weekly Assessment - Week 10, Second Test",
+   "type": "tf",
+   "text": "You can use an image to search about information by image instead of words.",
+   "answer": true
+  },
+  {
+   "id": "w10-t3-1",
+   "source": "Weekly Assessment - Week 10, Third Test",
+   "type": "tf",
+   "text": "Specialized kids browsers include parental control to monitor and follow children",
+   "answer": true
+  },
+  {
+   "id": "w10-t3-2",
+   "source": "Weekly Assessment - Week 10, Third Test",
+   "type": "tf",
+   "text": "During searching the internet, use ( - ) before the words you want to ignore in your search .",
+   "answer": true
+  },
+  {
+   "id": "w10-hw-1",
+   "source": "Weekly Assessment - Week 10, Homework",
+   "type": "mcq",
+   "text": "The ………… symbol is used when conduct research on the internet before the words you want to ignore in your result",
+   "choices": [
+    "( - )",
+    "( + )",
+    "( # )",
+    "( /)"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w10-hw-2",
+   "source": "Weekly Assessment - Week 10, Homework",
+   "type": "mcq",
+   "text": "When unknown person send you a warning message through the internet, you must…………………",
+   "choices": [
+    "ask your parents for help",
+    "open the message",
+    "add him as friend",
+    "share the message on the internet"
+   ],
+   "answer": 0
+  }
+ ],
+ "notes": [
+  "Excluded (cut off): Model 1 Q3 item 4 (blank hidden); possible hidden 5th item (unused 'harmful').",
+  "Model 2 Q3 item 5 included (end of sentence clipped, blank readable).",
+  "Week 10 questions added with teacher approval (answers derived from booklet; source PDF had no answer key). Week 10 Class Evaluation is an activity; not scored."
+ ]
+}

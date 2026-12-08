@@ -1,0 +1,38 @@
+{
+ "id": 13,
+ "unit": "General",
+ "title": "General ICT",
+ "pages": "Weekly Assessment Week 5 (First Test Q1, Third Test Q1)",
+ "status": {
+  "approval": "Approved (teacher: keep, these were given to students in the exam)"
+ },
+ "summary": [
+  {
+   "heading": "ICT tools",
+   "points": [
+    "**ICT** means Information and Communications Technology.",
+    "**ICT tools** include the **personal computer** and the **laptop**.",
+    "We can use ICT tools to **search for information on the internet**."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "w5-t1-1",
+   "source": "Weekly Assessment - Week 5, First Test",
+   "type": "tf",
+   "text": "ICT tools helps search about information through the internet",
+   "answer": true
+  },
+  {
+   "id": "w5-t3-1",
+   "source": "Weekly Assessment - Week 5, Third Test",
+   "type": "tf",
+   "text": "The personal computer and laptop is from ICT tools",
+   "answer": true
+  }
+ ],
+ "notes": [
+  "Summary wording written from the questions and lesson overviews; confirm with teacher."
+ ]
+}

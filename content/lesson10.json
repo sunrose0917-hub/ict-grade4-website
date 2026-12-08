@@ -1,0 +1,385 @@
+{
+ "id": 10,
+ "unit": "Unit 2: Digital Safety and Security Precautions",
+ "title": "Lesson 4: Entities Responsible for Solving Internet Problems",
+ "pages": "Booklet pp. 40-43",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "Who can help us online?",
+   "points": [
+    "Our **teacher**, our **family**, and official **police departments**."
+   ]
+  },
+  {
+   "heading": "1. Cyberbullying",
+   "points": [
+    "**Meaning:** someone **repeatedly** posts or sends you **mean, offensive or hurtful** messages.",
+    "**What to do:** stay calm, then follow 3 steps.",
+    "1. **Block** the bully. They can no longer contact you or see your updates.",
+    "2. **Ask your teacher or a family member** for support and advice.",
+    "3. **Report** it to the **Department of Anti-Cybercrime** to make an official complaint and take legal action.",
+    "Example: a stranger keeps sending insults on a gaming platform. Block them, tell your parents, and contact the Anti-Cybercrime police."
+   ]
+  },
+  {
+   "heading": "2. Identity theft",
+   "points": [
+    "**Meaning:** a person who is **not allowed** uses your personal information (account name, address, e-mail or phone number) to **pretend to be you** or do bad things.",
+    "**What to do:**",
+    "1. **Protect your personal data** and keep **passwords private**.",
+    "2. **Avoid unknown or suspicious strangers** online.",
+    "3. **Tell your family right away** about any strange activity, so they can help secure your accounts.",
+    "Example: someone makes a fake account with your photo and name to message your classmates. Tell your family at once."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Cyberbullying means receiving repeated messages containing offensive words.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "If you experience cyberbullying, you should keep it secret and tell no one.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Unauthorized use of your photo and personal information is considered identity theft.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Blocking a bully prevents them from sending messages or viewing your posts.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "The Anti-Cybercrime Department is the official legal entity handling digital crimes.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Using someone's address and phone number for malicious acts is called ...........",
+   "choices": [
+    "Data visualization",
+    "Spreadsheet design",
+    "Cyberbullying",
+    "Identity theft"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The quick action to prevent a bully from messaging you again is to perform a .......",
+   "choices": [
+    "Tag",
+    "Block",
+    "Download",
+    "Save"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The official law enforcement body specialized in tackling digital crimes is the .............",
+   "choices": [
+    "Postal Office",
+    "School Library",
+    "Anti-Cybercrime Department",
+    "Maintenance Center"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Sending repeated mean or hurtful messages to someone online is defined as ..................",
+   "choices": [
+    "Identity theft",
+    "Cyberbullying",
+    "Digital security",
+    "App updates"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To avoid falling victim to identity theft, you should avoid communicating with ..............",
+   "choices": [
+    "Strangers",
+    "Teachers",
+    "Family members",
+    "Close friends"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Block",
+    "Identity",
+    "Repeated",
+    "stealing",
+    "Complaint"
+   ],
+   "text": "Cyberbullying involves sending offensive text messages in a .................. manner.",
+   "answer": "Repeated"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Block",
+    "Identity",
+    "Repeated",
+    "stealing",
+    "Complaint"
+   ],
+   "text": "Restricting a bully's access to your profile is called making a ..........",
+   "answer": "Block"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Block",
+    "Identity",
+    "Repeated",
+    "stealing",
+    "Complaint"
+   ],
+   "text": "Misusing someone's email or personal profile constitutes theft of .......",
+   "answer": "Identity"
+  },
+  {
+   "id": "b1-q3-4",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Block",
+    "Identity",
+    "Repeated",
+    "stealing",
+    "Complaint"
+   ],
+   "text": "Victims of digital hazards can file an official .................. with cybercrime police.",
+   "answer": "Complaint"
+  },
+  {
+   "id": "b1-q3-5",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Block",
+    "Identity",
+    "Repeated",
+    "stealing",
+    "Complaint"
+   ],
+   "text": "Protecting personal passwords prevents strangers from .......... your ...",
+   "answer": "stealing"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Cyberbullying and identity theft are common issues users might encounter online.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Blocking a user stops them from accessing your profile or contacting you.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Seeking advice from parents or teachers helps resolve online hazards safely.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Identity theft refers exclusively to stealing money and excludes online accounts.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Law enforcement agencies offer no protection against digital harassment.",
+   "answer": false
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "A student faces ....... when someone deliberately sends insults repeatedly online.",
+   "choices": [
+    "Direct learning",
+    "Fast search",
+    "Cyberbullying",
+    "System updates"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The correct action upon encountering an uncomfortable situation online is ..........",
+   "choices": [
+    "Informing parents or teachers immediately",
+    "Deleting all files",
+    "Talking to strangers",
+    "Ignoring safety rules"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Identity thieves attempt to obtain personal data such as your .........",
+   "choices": [
+    "Address and phone number",
+    "Book chapter title",
+    "Capital city names",
+    "Daily weather forecast"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The Anti-Cybercrime Department steps in to provide assistance and ........",
+   "choices": [
+    "Fix broken hardware",
+    "Take legal procedures",
+    "Sell electronic SIM cards",
+    "Teach computer classes"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "You can protect your account from identity theft by ..........",
+   "choices": [
+    "Sharing passwords with everyone",
+    "Talking to unknown users",
+    "Keeping personal details confidential",
+    "Posting phone numbers"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Teacher",
+    "Legal",
+    "block",
+    "Strangers",
+    "Theft"
+   ],
+   "text": "You can turn to your ............. when bullied online for proper advice.",
+   "answer": "Teacher"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Teacher",
+    "Legal",
+    "block",
+    "Strangers",
+    "Theft"
+   ],
+   "text": "Impersonating your email account is considered identity ...........",
+   "answer": "Theft"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Teacher",
+    "Legal",
+    "block",
+    "Strangers",
+    "Theft"
+   ],
+   "text": "The Anti-Cybercrime police take essential ............. measures against offenders.",
+   "answer": "Legal"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Teacher",
+    "Legal",
+    "block",
+    "Strangers",
+    "Theft"
+   ],
+   "text": "Refraining from talking to online .............. minimizes digital dangers.",
+   "answer": "Strangers"
+  },
+  {
+   "id": "b2-q3-5",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Teacher",
+    "Legal",
+    "block",
+    "Strangers",
+    "Theft"
+   ],
+   "text": "The ..... option helps users eliminate unwanted messages from ...",
+   "answer": "block"
+  }
+ ],
+ "notes": [
+  "Model 1 Q3 item 5 and Model 2 Q3 item 5 are clipped at the end of the sentence; blanks readable; included.",
+  "No weekly assessment questions cover this lesson (Week 8 block question kept in Unit 2 Lesson 1)."
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "id": 2,
+ "unit": "Unit 1: The Role of ICT in Our Lives",
+ "title": "Lesson 2: Computers and Their Components",
+ "pages": "Booklet pp. 7-10; Weekly Assessment Week 2 and Week 7 (First Test)",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "What is a computer?",
+   "points": [
+    "A computer is an **electronic device** that **stores**, **processes** and **retrieves** data.",
+    "You can use it to write documents, browse the internet, play games, and make presentations or videos."
+   ]
+  },
+  {
+   "heading": "Types of computers",
+   "points": [
+    "**Desktop**: stays in one place. It has a separate central processor unit, monitor, mouse and keyboard.",
+    "**Laptop**: portable, all-in-one. It has a built-in screen and keyboard.",
+    "**Tablet**: light, with a touch screen. Mainly used to look at content.",
+    "**Touchscreen devices**: touch computers, smart displays and handheld game consoles."
+   ]
+  },
+  {
+   "heading": "Basic peripherals",
+   "points": [
+    "**Keyboard**: types text and numbers.",
+    "**Mouse / Touchpad / Touchscreen**: move items and select options.",
+    "**Screen (Monitor)**: lets you see what you are doing.",
+    "**Extras**: speakers, webcams and microphones."
+   ]
+  },
+  {
+   "heading": "Hardware and software",
+   "points": [
+    "**Software** means programs, apps and operating systems. It gives instructions to the hardware.",
+    "**Hardware** means the physical parts you can touch.",
+    "**Input devices** let you talk to the computer: keyboard, mouse, touchscreen, camera, microphone.",
+    "**Output devices** show results: monitor/screen, speakers, printer, braille terminal.",
+    "A **touchscreen** is **both** an input and an output device: you **touch** it to choose things (input), and it **shows** pictures and text (output)."
+   ]
+  },
+  {
+   "heading": "Assistive technology devices",
+   "points": [
+    "**Speech synthesizer**: turns written text into spoken words. It helps **non-verbal** people (people who cannot speak) to communicate and use computers. Example: a screen-reading app reads typed messages aloud through speakers.",
+    "**Braille terminal**: turns screen text into raised dots. Visually impaired users can read it by touch."
+   ]
+  },
+  {
+   "heading": "How a computer works with data",
+   "points": [
+    "**Data (Input)** goes in, the **CPU** processes it, and the computer shows **Information (Output)**.",
+    "**You, the user**, are the most important part of the system.",
+    "The quality of the output depends on how **accurate** your input data is."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "A computer is an electronic device used to store, process, and retrieve data.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "A printer is considered an input device in a computer system.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "The mouse and touchscreen are used to move and select items on screen.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Tangible physical components of a computer are called Software.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Computer output quality depends on the accuracy of data entered by the user.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "A speech synthesizer device helps people with special needs who are ..................",
+   "choices": [
+    "Non-verbal",
+    "Blind",
+    "Deaf",
+    "Elderly"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "An input device used to record sound into the computer is the .......",
+   "choices": [
+    "Speaker",
+    "Microphone",
+    "Standard screen",
+    "Printer"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The most important part of a computer system is the ..................",
+   "choices": [
+    "Software",
+    "Processor",
+    "Camera",
+    "User"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": ".................. is used to produce text and images on paper.",
+   "choices": [
+    "Mouse",
+    "Printer",
+    "Camera",
+    "Keyboard"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Tangible hardware components are divided into input devices and .................. devices.",
+   "choices": [
+    "Software",
+    "Network",
+    "Communication",
+    "Output"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Data",
+    "Output",
+    "Keyboards",
+    "Braille",
+    "Laptops"
+   ],
+   "text": "Computers come in various forms, such as desktop and ..................",
+   "answer": "Laptops"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Data",
+    "Output",
+    "Keyboards",
+    "Braille",
+    "Laptops"
+   ],
+   "text": ".................. device acts as an output component assisting visually impaired users.",
+   "answer": "Braille"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Data",
+    "Output",
+    "Keyboards",
+    "Braille",
+    "Laptops"
+   ],
+   "text": "The computer receives .................. and processes it to display useful information.",
+   "answer": "Data"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Computers can be used to create presentations and videos.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "A web camera is an output device in computer hardware.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Tangible physical components of a computer are referred to as Hardware.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Speakers are input devices responsible for sound recording.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Touchscreens function only as output units and cannot accept inputs.",
+   "answer": false
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "A Braille terminal for the blind belongs to .................. devices.",
+   "choices": [
+    "Input",
+    "Output",
+    "Storage",
+    "Networking"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The device that enables typing letters and text is the ..................",
+   "choices": [
+    "Mouse",
+    "Keyboard",
+    "Microphone",
+    "Speaker"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "To listen to audio output from a computer, we use ..................",
+   "choices": [
+    "Cameras",
+    "Scanners",
+    "Speakers",
+    "Keyboards"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Results displayed by a computer after processing data are called .",
+   "choices": [
+    "Inputs",
+    "Information",
+    "Hardware",
+    "Operating Systems"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "You can capture photos and feed them into a computer using a ....",
+   "choices": [
+    "Screen",
+    "Camera",
+    "Speech Synthesizer",
+    "Speaker"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Software",
+    "Speech Synthesizer",
+    "Desktop",
+    "Mouse",
+    "Processing"
+   ],
+   "text": ".................. assists non-verbal individuals in communicating audio output.",
+   "answer": "Speech Synthesizer"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Software",
+    "Speech Synthesizer",
+    "Desktop",
+    "Mouse",
+    "Processing"
+   ],
+   "text": "Applications that run on computers are called ..................",
+   "answer": "Software"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Software",
+    "Speech Synthesizer",
+    "Desktop",
+    "Mouse",
+    "Processing"
+   ],
+   "text": "Computers are used for storing, .................. and retrieving data.",
+   "answer": "Processing"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Software",
+    "Speech Synthesizer",
+    "Desktop",
+    "Mouse",
+    "Processing"
+   ],
+   "text": ".................. is used to move the cursor and select items on screen.",
+   "answer": "Mouse"
+  },
+  {
+   "id": "w2-t1-1",
+   "source": "Weekly Assessment - Week 2, First Test",
+   "type": "mcq",
+   "text": "……………. is used to output sounds from the computer.",
+   "choices": [
+    "speech synthesizer",
+    "microphone",
+    "keyboard",
+    "printer"
+   ],
+   "answer": 0,
+   "flag": "Loose fit: booklet says speakers output audio; speech synthesizer turns text into spoken words."
+  },
+  {
+   "id": "w2-t1-2",
+   "source": "Weekly Assessment - Week 2, First Test",
+   "type": "mcq",
+   "text": "The …………….. is used to display data, photos and videos.",
+   "choices": [
+    "screen",
+    "sound",
+    "keyboard",
+    "printer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w2-t2-1",
+   "source": "Weekly Assessment - Week 2, Second Test",
+   "type": "mcq",
+   "text": "……………. is from input units.",
+   "choices": [
+    "microphone",
+    "speech synthesizer",
+    "screen",
+    "printer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w2-t2-2",
+   "source": "Weekly Assessment - Week 2, Second Test",
+   "type": "mcq",
+   "text": "The ……………. is used to help nonverbal people to use computer.",
+   "choices": [
+    "speech synthesizer",
+    "microphone",
+    "speaker",
+    "printer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w2-t3-1",
+   "source": "Weekly Assessment - Week 2, Third Test",
+   "type": "mcq",
+   "text": "…………… help blind people to use the computer.",
+   "choices": [
+    "braille terminal",
+    "mouse",
+    "keyboard",
+    "printer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w2-t3-2",
+   "source": "Weekly Assessment - Week 2, Third Test",
+   "type": "mcq",
+   "text": "The …………… is used to enter text and photos from paper to computer.",
+   "choices": [
+    "scanner",
+    "microphone",
+    "mouse",
+    "printer"
+   ],
+   "answer": 0,
+   "flag": "Scanner is not in the booklet; accepted by teacher."
+  },
+  {
+   "id": "w2-hw-1",
+   "source": "Weekly Assessment - Week 2, Homework",
+   "type": "mcq",
+   "text": "The keyboard is used to enter …………... to the computer.",
+   "choices": [
+    "letters and numbers",
+    "images",
+    "sound",
+    "videos"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w2-hw-2",
+   "source": "Weekly Assessment - Week 2, Homework",
+   "type": "mcq",
+   "text": "…………… allows blind people to use the computer.",
+   "choices": [
+    "braille terminal",
+    "mouse",
+    "keyboard",
+    "printer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w7-t1-1",
+   "source": "Weekly Assessment - Week 7, First Test",
+   "type": "tf",
+   "text": "The keyboard used to enter letters and numbers to computer.",
+   "answer": true
+  },
+  {
+   "id": "w7-t1-2",
+   "source": "Weekly Assessment - Week 7, First Test",
+   "type": "tf",
+   "text": "Braille terminal allows blind people to use the computer.",
+   "answer": true
+  }
+ ],
+ "notes": [
+  "Excluded (cut off in scan, awaiting clear text): Booklet Model 1 Q3 item 4 ('Quality of ... depends on the user's knowledge of operating ...'); Model 2 Q3 item 5 ('... computers and touchscreen devices represent physical ...')."
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "id": 6,
+ "unit": "Unit 1: The Role of ICT in Our Lives",
+ "title": "Lesson 6: Data Collection and Analysis Sources",
+ "pages": "Booklet pp. 23-26; Weekly Assessment Week 6 and Week 7 (Homework Q2)",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "The 3 steps",
+   "points": [
+    "Researchers follow **3 steps**: **1. Data Collection**, **2. Data Analysis**, **3. Data Visualization** (showing data with graphs)."
+   ]
+  },
+  {
+   "heading": "Step 1: Data Collection",
+   "points": [
+    "Collect data from many **trustworthy** sources to get **accurate** results.",
+    "**Books and articles**: printed library books or online e-books.",
+    "**Records and reports**: official papers about past or statistical events.",
+    "**Polls / surveys**: asking a group questions about a topic.",
+    "**Experiments**: getting results by watching and testing.",
+    "**Personal interviews**: talking with experts.",
+    "Example: a student learns about electricity use by interviewing an engineer and giving a survey to neighbors."
+   ]
+  },
+  {
+   "heading": "Step 2: Data Analysis",
+   "points": [
+    "It comes **right after** collecting. It is the \"understanding and filtering\" step.",
+    "**Review data**: read the details and find patterns that repeat.",
+    "**Cleanse data**: check it is correct. Remove data that is **wrong** or doesn't belong.",
+    "**Extract results**: organize the data into clear ideas.",
+    "Example: remove unfinished survey answers before counting the final voting percentages."
+   ]
+  },
+  {
+   "heading": "Step 3: Data Visualization",
+   "points": [
+    "The last step. It shows the results in a **clear, nice-looking** way.",
+    "**Bar chart**: the most popular tool. It makes it easy to **compare** groups (for example, the number of people in two cities).",
+    "**Microsoft Excel**: the most famous **spreadsheet** program. It turns a table of numbers into a bar graph with **one click**.",
+    "**Why graphs matter**: you can read, compare and understand results **at a glance**, without reading pages of numbers.",
+    "Example: an Excel bar graph shows Cairo (10 million) against Alexandria (5 million), so you see the difference quickly."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Microsoft Excel is used to build spreadsheets and create graphs.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Bar charts cannot be used to compare data across different cities.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Spreadsheet software presents complex numerical data clearly.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Graphs are used exclusively for writing school essays.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Data visualization aids users in comprehending collected facts quickly.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The primary software application used for creating spreadsheets and data graphs is ..................",
+   "choices": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Photoshop"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To easily compare population numbers between two cities, explorers use a ..................",
+   "choices": [
+    "Bar chart",
+    "Printer",
+    "Voice recorder",
+    "Camera"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Microsoft Excel presents summarized data in a way that is ..............",
+   "choices": [
+    "Complex",
+    "Audio-only",
+    "Difficult",
+    "Clear and concise"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Converting organized numerical data into visual charts is called data",
+   "choices": [
+    "Encryption",
+    "Programming",
+    "Visualization",
+    "Downloading"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Graphical representations show comparisons between data categories .........",
+   "choices": [
+    "Harder",
+    "Easily",
+    "Slowly",
+    "Poorly"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Graphically",
+    "numerical",
+    "Excel",
+    "Concise",
+    "Bar chart"
+   ],
+   "text": "Researchers represent collected survey data ............ using charts.",
+   "answer": "Graphically"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Graphically",
+    "numerical",
+    "Excel",
+    "Concise",
+    "Bar chart"
+   ],
+   "text": "Spreadsheet tables are constructed using Microsoft ........ software.",
+   "answer": "Excel"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Graphically",
+    "numerical",
+    "Excel",
+    "Concise",
+    "Bar chart"
+   ],
+   "text": "Excel helps display numerical data in a clear, .................. format.",
+   "answer": "Concise"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Excel software assists researchers in interpreting collected data.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Bar charts complicate comparing numerical values.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Spreadsheet applications allow data to be represented graphically.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Summarizing data in chart form speeds up analytical understanding.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Excel is classified as a physical computer hardware peripheral.",
+   "answer": false
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Creating clear visual tables and graphical charts relies on ................",
+   "choices": [
+    "PowerPoint",
+    "Word",
+    "Excel",
+    "Radar"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The visual tool designed to compare different data categories side-by-side is a ..........",
+   "choices": [
+    "Email",
+    "Bar chart",
+    "GPS",
+    "Speaker"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The main goal of using Microsoft Excel in research is to ..................",
+   "choices": [
+    "Organize and analyze data",
+    "Take photos",
+    "Record audio clips",
+    "Run games"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "When comparing urban population statistics, bar charts display differences ..........",
+   "choices": [
+    "Slowly",
+    "Harder",
+    "Poorly",
+    "Easily"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Microsoft Excel belongs to the software category of ..................",
+   "choices": [
+    "Spreadsheets",
+    "Word processors",
+    "Presentations",
+    "System OS"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Collected",
+    "Visualizing",
+    "Bar chart",
+    "Clear",
+    "Spreadsheets"
+   ],
+   "text": "Excel helps users understand data they have ..................",
+   "answer": "Collected"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Collected",
+    "Visualizing",
+    "Bar chart",
+    "Clear",
+    "Spreadsheets"
+   ],
+   "text": "Using a .................. simplifies comparative analysis.",
+   "answer": "Bar chart"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Collected",
+    "Visualizing",
+    "Bar chart",
+    "Clear",
+    "Spreadsheets"
+   ],
+   "text": "Excel displays statistical findings in a .................. manner.",
+   "answer": "Clear"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Collected",
+    "Visualizing",
+    "Bar chart",
+    "Clear",
+    "Spreadsheets"
+   ],
+   "text": "Microsoft Excel is specialized software for creating numerical .........",
+   "answer": "Spreadsheets"
+  },
+  {
+   "id": "w6-t1-1",
+   "source": "Weekly Assessment - Week 6, First Test",
+   "type": "tf",
+   "text": "One of the common sources to collect data is survey",
+   "answer": true
+  },
+  {
+   "id": "w6-t1-2",
+   "source": "Weekly Assessment - Week 6, First Test",
+   "type": "tf",
+   "text": "Entrainment videos and interviews are from reliable sources to collect data",
+   "answer": false
+  },
+  {
+   "id": "w6-t2-1",
+   "source": "Weekly Assessment - Week 6, Second Test",
+   "type": "tf",
+   "text": "You must be sure about the accuracy of the information you collected about any phenomenon or problem",
+   "answer": true
+  },
+  {
+   "id": "w6-t2-2",
+   "source": "Weekly Assessment - Week 6, Second Test",
+   "type": "tf",
+   "text": "Paint program is from the useful tools used to collect and express data",
+   "answer": false
+  },
+  {
+   "id": "w6-t3-1",
+   "source": "Weekly Assessment - Week 6, Third Test",
+   "type": "tf",
+   "text": "It is preferable to express the data that collected about a problem by chart before analyze them",
+   "answer": false
+  },
+  {
+   "id": "w6-t3-2",
+   "source": "Weekly Assessment - Week 6, Third Test",
+   "type": "tf",
+   "text": "Books and articles are from reliable sources when collect data.",
+   "answer": true
+  },
+  {
+   "id": "w6-hw-1",
+   "source": "Weekly Assessment - Week 6, Homework",
+   "type": "mcq",
+   "text": "Which of the following program consider the best to express data in chart",
+   "choices": [
+    "power point",
+    "paint",
+    "word",
+    "Excel"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w6-hw-2",
+   "source": "Weekly Assessment - Week 6, Homework",
+   "type": "mcq",
+   "text": "…………….. is from reliable sources to collect data",
+   "choices": [
+    "surveys and experiments",
+    "social networks",
+    "entertainment videos",
+    "interviews"
+   ],
+   "answer": 0,
+   "flag": "Booklet also lists interviews as reliable; teacher model answer is surveys and experiments."
+  },
+  {
+   "id": "w7-hw-2",
+   "source": "Weekly Assessment - Week 7, Homework",
+   "type": "mcq",
+   "text": "Which of the following programs is better in represent data by charts ….",
+   "choices": [
+    "Power point",
+    "Paint",
+    "Word",
+    "Excel"
+   ],
+   "answer": 3
+  }
+ ],
+ "notes": [
+  "Model 1 Q3 may have hidden items (unused: numerical, Bar chart).",
+  "Week 6 Class Evaluation (Excel chart of Ahmed's survey: 3 phones, 5 laptops, 2 tablets) is an activity; not included in scoring (default).",
+  "Week 7 Homework Q1 (magnetometer) still unresolved: model answer 'magnetic fields' is not an option; excluded."
+ ]
+}

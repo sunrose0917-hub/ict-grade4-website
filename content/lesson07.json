@@ -1,0 +1,434 @@
+{
+ "id": 7,
+ "unit": "Unit 2: Digital Safety and Security Precautions",
+ "title": "Lesson 1: Protection against Internet Hazards",
+ "pages": "Booklet pp. 27-30; Weekly Assessment Week 8",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "Ways to talk online",
+   "points": [
+    "You can talk online on a computer, smartphone or tablet.",
+    "**Instant messaging**: fast chat messages. Example: a quick text or voice note to a friend on WhatsApp.",
+    "**E-mail**: formal messages for school or official work. Example: sending homework to your teacher's inbox.",
+    "**Direct messages**: private one-to-one messages on social media. Example: asking a classmate about a missed lesson.",
+    "**Communication forums**: public online groups that talk about the same topic. Example: a school forum to share science project ideas."
+   ]
+  },
+  {
+   "heading": "Be careful!",
+   "points": [
+    "Some people online are **unkind** or try to **steal your personal data**.",
+    "**Personal data** = your **full name**, **home address**, **phone number** and **school name**.",
+    "**Rule:** never share personal data online **without asking your teacher or a family member first**.",
+    "Example: if a stranger asks for your school name or address, say no and tell an adult right away."
+   ]
+  },
+  {
+   "heading": "Safety rules",
+   "points": [
+    "**Links:** never click **unknown or suspicious links**.",
+    "**Unsafe websites:** if you land on one by accident, **leave immediately** and **tell your teacher or a family member**.",
+    "**Privacy settings:** set social media so **only your friends and family** can see your information and posts.",
+    "**Think before you publish** photos or videos. Ask: Is it appropriate? Could it **embarrass or harm** me or others?"
+   ]
+  },
+  {
+   "heading": "Downloading danger",
+   "points": [
+    "Some files have **viruses**.",
+    "Viruses can **damage your device** or **track your personal data**."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Your school name and address are personal data that shouldn't be shared with strangers.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "You can safely click on any link sent by an unknown person.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Thinking before publishing photos helps avoid embarrassing others.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Viruses inside downloaded files can damage your device or track your data.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Social media profiles should always remain public without privacy settings.",
+   "answer": false
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "If you accidentally land on an unsafe website, you should ................",
+   "choices": [
+    "Keep browsing it",
+    "Share its link with friends",
+    "Leave immediately and inform a parent",
+    "Unplug the screen"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "You can communicate online using various tools, including ..............",
+   "choices": [
+    "Ground-Penetrating Radar",
+    "E-mail and instant messaging",
+    "Magnetometers",
+    "Printers"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Ensuring that only friends and family view your online posts is done through ..................",
+   "choices": [
+    "Privacy settings",
+    "Screen brightness",
+    "Volume controls",
+    "Keyboard shortcuts"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Downloaded viruses from untrusted sites are used to ..................",
+   "choices": [
+    "Speed up the device",
+    "Increase storage space",
+    "Track personal data or damage devices",
+    "Improve image quality"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Before downloading any file from the internet, you must make sure the site is ..............",
+   "choices": [
+    "Untrusted",
+    "Slow",
+    "Blocked",
+    "Reliable"
+   ],
+   "answer": 3,
+   "flag": "'Reliable sites' not written in this lesson's text; accepted by teacher."
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Personal",
+    "Viruses",
+    "Privacy",
+    "prevents",
+    "Reliable"
+   ],
+   "text": "Full names, home addresses, and school names are considered .................. data.",
+   "answer": "Personal"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Personal",
+    "Viruses",
+    "Privacy",
+    "prevents",
+    "Reliable"
+   ],
+   "text": "Files downloaded from unknown websites may contain damaging ...................",
+   "answer": "Viruses"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Personal",
+    "Viruses",
+    "Privacy",
+    "prevents",
+    "Reliable"
+   ],
+   "text": "Adjusting account .................. prevents strangers from viewing your details.",
+   "answer": "Privacy"
+  },
+  {
+   "id": "b1-q3-4",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Personal",
+    "Viruses",
+    "Privacy",
+    "prevents",
+    "Reliable"
+   ],
+   "text": "Always download files exclusively from .................. websites.",
+   "answer": "Reliable"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "E-mail and communication forums are recognized online communication means.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Sharing your phone number and address with online strangers is completely safe.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Rechecking links before clicking protects you from digital hazards.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Computer viruses cannot harm hardware or track user activity.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Consulting teachers or parents is essential when facing unsafe online situations.",
+   "answer": true
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "All of the following are personal data that must be protected EXCEPT ..................",
+   "choices": [
+    "Home address",
+    "Capital city name in a geography book",
+    "Full name",
+    "Phone number"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "When receiving a strange, unknown link, you should ..................",
+   "choices": [
+    "Click on it immediately",
+    "Avoid clicking on it",
+    "Forward it to all friends",
+    "Download all its files"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "An online tool that allows direct private communication between two people is ..................",
+   "choices": [
+    "Direct messaging",
+    "Computer printer",
+    "Hardware scanner",
+    "Standard monitor"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "You must consult your teacher or family member before ..................",
+   "choices": [
+    "Closing the screen",
+    "Turning on room lights",
+    "Writing class notes",
+    "Sharing personal data online"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Ensuring photos and videos are appropriate before publishing protects people from ..................",
+   "choices": [
+    "Digital safety",
+    "Harm or embarrassment",
+    "Internet speed",
+    "Learning online"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tablets",
+    "viruses",
+    "Unkind",
+    "Links",
+    "Teacher"
+   ],
+   "text": "Computers, smartphones, and ......... are used for digital communication.",
+   "answer": "Tablets"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tablets",
+    "viruses",
+    "Unkind",
+    "Links",
+    "Teacher"
+   ],
+   "text": "Some people interact online with bad intentions or to be ...................",
+   "answer": "Unkind"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tablets",
+    "viruses",
+    "Unkind",
+    "Links",
+    "Teacher"
+   ],
+   "text": "Users should avoid clicking on suspicious or unknown ...................",
+   "answer": "Links"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tablets",
+    "viruses",
+    "Unkind",
+    "Links",
+    "Teacher"
+   ],
+   "text": "If you encounter inappropriate content online, seek help from your .................. or parents.",
+   "answer": "Teacher"
+  },
+  {
+   "id": "w8-t1-1",
+   "source": "Weekly Assessment - Week 8, First Test",
+   "type": "tf",
+   "text": "Computers and cell phones used to communicate through the internet",
+   "answer": true
+  },
+  {
+   "id": "w8-t1-2",
+   "source": "Weekly Assessment - Week 8, First Test",
+   "type": "tf",
+   "text": "You must share your personal data to all users to see and save them",
+   "answer": false
+  },
+  {
+   "id": "w8-t2-1",
+   "source": "Weekly Assessment - Week 8, Second Test",
+   "type": "tf",
+   "text": "Text messages and instant messages are used to communicate with friends",
+   "answer": true
+  },
+  {
+   "id": "w8-t2-2",
+   "source": "Weekly Assessment - Week 8, Second Test",
+   "type": "tf",
+   "text": "Spam messages is an unwanted messages that include advertise about product received from unknown address",
+   "answer": true
+  },
+  {
+   "id": "w8-t3-1",
+   "source": "Weekly Assessment - Week 8, Third Test",
+   "type": "tf",
+   "text": "You must know who you are chatting with through the internet",
+   "answer": true
+  },
+  {
+   "id": "w8-t3-2",
+   "source": "Weekly Assessment - Week 8, Third Test",
+   "type": "tf",
+   "text": "Use download feature to block people that you don’t want to communicate with in social media.",
+   "answer": false
+  },
+  {
+   "id": "w8-hw-1",
+   "source": "Weekly Assessment - Week 8, Homework",
+   "type": "mcq",
+   "text": "You received unknown video from one who don’t know in your social media account, you must ……….",
+   "choices": [
+    "download the file to see it",
+    "tell your parents and don’t open the file",
+    "tell all your friends",
+    "open the file then tell your parents"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w8-hw-2",
+   "source": "Weekly Assessment - Week 8, Homework",
+   "type": "mcq",
+   "text": "One of your friends sent you a scary and strange photo, you must ……….",
+   "choices": [
+    "send photo to all your friends",
+    "tell your parents to help you",
+    "copy the photo to your device",
+    "send thanks to the sender"
+   ],
+   "answer": 1
+  }
+ ],
+ "notes": [
+  "Excluded (cut off in scan): Model 1 Q3 item 5; possible hidden Model 2 Q3 item 5.",
+  "Week 8 Third Test Q2 (block) kept here by default.",
+  "Week 8 Class Evaluation is an activity; not scored."
+ ]
+}

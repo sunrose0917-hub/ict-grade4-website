@@ -1,0 +1,442 @@
+{
+ "id": 5,
+ "unit": "Unit 1: The Role of ICT in Our Lives",
+ "title": "Lesson 5: Common Technological Problems and Solutions",
+ "pages": "Booklet pp. 19-22; Weekly Assessment Week 5 and Week 7 (Third Test Q2)",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "Problems happen, and we can fix them",
+   "points": [
+    "Computers, phones and tablets can have problems.",
+    "**Simple steps can solve most of them.**"
+   ]
+  },
+  {
+   "heading": "1. An app won't open",
+   "points": [
+    "Possible causes: the app is frozen, old (outdated) or damaged (corrupted).",
+    "**Restart** your device and try again.",
+    "**Update** the app to its newest version from the app store.",
+    "**Uninstall** (delete) the app, then **reinstall** it."
+   ]
+  },
+  {
+   "heading": "2. The screen freezes / the system stops answering",
+   "points": [
+    "Possible causes: too much load on the system memory, or one app stopped responding.",
+    "On Windows, press **Ctrl + Alt + Del** together to open Task Manager and close the app that isn't responding.",
+    "**Shut down** the device completely and **restart** it."
+   ]
+  },
+  {
+   "heading": "3. You can't find a file",
+   "points": [
+    "Word files: check the **Documents** folder.",
+    "Pictures and videos: check the **Pictures** or **Videos** folder.",
+    "Files from the internet: check the **Downloads** folder.",
+    "Or use the **Search Box** at the bottom of the screen and type the file name."
+   ]
+  },
+  {
+   "heading": "4. The mouse isn't working",
+   "points": [
+    "Possible causes: the cable is not plugged in, or the battery of a wireless mouse is empty.",
+    "Check that the cable is firmly in the correct port.",
+    "For a **wireless** mouse, **replace** the battery or **recharge** it.",
+    "If it still fails, **replace** the mouse with a new one."
+   ]
+  },
+  {
+   "heading": "5. No internet connection",
+   "points": [
+    "Possible causes: the service stopped, or the Wi-Fi **router** failed.",
+    "Check the device is on the correct **Wi-Fi network**.",
+    "Check the Wi-Fi router and **restart** it.",
+    "If it still doesn't work, **contact your Internet Service Provider (ISP)**."
+   ]
+  },
+  {
+   "heading": "Remember",
+   "points": [
+    "If you can't fix the problem, **ask your teacher or a family member** for help."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Files downloaded from the internet are typically stored in Downloads.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "If the mouse stops working, you must replace the entire computer immediately.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Ctrl + Alt + Del is used to force-close frozen apps on Windows.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Reinstalling an application can resolve opening errors.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Technical issues always require hiring an engineer to fix.",
+   "answer": false
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To locate a saved Word document, check the folder named ..........",
+   "choices": [
+    "Pictures",
+    "Videos",
+    "Documents",
+    "Downloads"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "When a computer screen freezes, press the shortcut keys ............",
+   "choices": [
+    "Ctrl + Alt + Del",
+    "Shift + Enter",
+    "Tab + Esc",
+    "Alt + Space"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "If an application fails to open, the first recommended troubleshooting step is ..................",
+   "choices": [
+    "Replace screen",
+    "Buy printer",
+    "Unplug power",
+    "Restart device"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Downloaded internet files are stored inside the folder named .........",
+   "choices": [
+    "Documents",
+    "Downloads",
+    "Pictures",
+    "Music"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "If a wireless mouse stops responding, you should check its ..........",
+   "choices": [
+    "Battery",
+    "Screen",
+    "Keyboard",
+    "Microphone"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Search Box",
+    "teachers",
+    "Pictures",
+    "Reinstall",
+    "Router"
+   ],
+   "text": "Use the desktop .................. to locate misplaced files by name.",
+   "answer": "Search Box"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Search Box",
+    "teachers",
+    "Pictures",
+    "Reinstall",
+    "Router"
+   ],
+   "text": "Image files are stored inside the .................. folder.",
+   "answer": "Pictures"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Search Box",
+    "teachers",
+    "Pictures",
+    "Reinstall",
+    "Router"
+   ],
+   "text": "You can uninstall and .................. faulty applications.",
+   "answer": "Reinstall"
+  },
+  {
+   "id": "b1-q3-4",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Search Box",
+    "teachers",
+    "Pictures",
+    "Reinstall",
+    "Router"
+   ],
+   "text": "Restart your Wi-Fi .................. when internet connectivity fails.",
+   "answer": "Router"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Restarting a computer helps clear temporary app glitches.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Video files created on devices are stored inside the Documents folder.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Rechecking cable ports is essential when a wired mouse stops working.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Router restarts can resolve temporary internet disruptions.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Windows offers no built-in method to terminate frozen apps.",
+   "answer": false
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "If internet problems persist after restarting the router, contact your ...",
+   "choices": [
+    "Internet provider",
+    "Electronics shop",
+    "App designer",
+    "Screen technician"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The default folder for storing image files on computers is ..................",
+   "choices": [
+    "Videos",
+    "Documents",
+    "Downloads",
+    "Pictures"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "When the system freezes and stops responding to commands, you should ...........",
+   "choices": [
+    "Delete files",
+    "Restart device",
+    "Change keyboard",
+    "Buy new mouse"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "If you misplace a file on your system, type its name into the ...........",
+   "choices": [
+    "Excel app",
+    "Control panel",
+    "Search Box",
+    "Web browser"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Unresponsiveness in a wired mouse is often caused by ..................",
+   "choices": [
+    "Loose cable connection",
+    "Damaged monitor",
+    "No internet connection",
+    "Muted audio"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Updates",
+    "frozen",
+    "Videos",
+    "Documents",
+    "Wireless"
+   ],
+   "text": "Regular app .................. prevent technical software bugs.",
+   "answer": "Updates"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Updates",
+    "frozen",
+    "Videos",
+    "Documents",
+    "Wireless"
+   ],
+   "text": "Video clips are saved in the .................. folder.",
+   "answer": "Videos"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Updates",
+    "frozen",
+    "Videos",
+    "Documents",
+    "Wireless"
+   ],
+   "text": "Text files created in Word belong in the .................. folder.",
+   "answer": "Documents"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Updates",
+    "frozen",
+    "Videos",
+    "Documents",
+    "Wireless"
+   ],
+   "text": "A ........ mouse requires battery replacement when power runs out.",
+   "answer": "Wireless"
+  },
+  {
+   "id": "w5-t1-2",
+   "source": "Weekly Assessment - Week 5, First Test",
+   "type": "tf",
+   "text": "Software Update is one the suggest solution to solve the problem of an app not open",
+   "answer": true
+  },
+  {
+   "id": "w5-t2-2",
+   "source": "Weekly Assessment - Week 5, Second Test",
+   "type": "tf",
+   "text": "To solve the problem of mouse not work, buy new keyboard",
+   "answer": false
+  },
+  {
+   "id": "w5-t3-2",
+   "source": "Weekly Assessment - Week 5, Third Test",
+   "type": "tf",
+   "text": "To solve the problem of screen freeze, press and (Alt +Ctrl +Del) for short period .",
+   "answer": true
+  },
+  {
+   "id": "w5-hw-1",
+   "source": "Weekly Assessment - Week 5, Homework",
+   "type": "mcq",
+   "text": "To solve the problem of screen freeze ( don’t display information) press ……………… together",
+   "choices": [
+    "Alt +Ctrl +Del",
+    "Alt + Shift",
+    "Alt +F8",
+    "Del + F10"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w5-hw-2",
+   "source": "Weekly Assessment - Week 5, Homework",
+   "type": "mcq",
+   "text": "To solve the problem that keyboard isn’t type ……………..",
+   "choices": [
+    "make sure to connect printer",
+    "connect hearing aids",
+    "change the mouse",
+    "make sure to connect keyboard cable"
+   ],
+   "answer": 3,
+   "flag": "Keyboard not covered in booklet; teacher model answer."
+  },
+  {
+   "id": "w7-t3-2",
+   "source": "Weekly Assessment - Week 7, Third Test",
+   "type": "tf",
+   "text": "To solve the problem of the mouse damage, buy new keyboard.",
+   "answer": false
+  }
+ ],
+ "notes": [
+  "Model 1 Q3 may have a hidden 5th item (unused choice 'teachers'); not included.",
+  "Model 2 Q3 item 4 slightly clipped but readable; possible hidden 5th item (unused 'frozen').",
+  "Week 5 First Test Q1 (ICT tools search info: TRUE) and Third Test Q1 (PC and laptop are ICT tools: TRUE) go to a final General ICT section (default)."
+ ]
+}

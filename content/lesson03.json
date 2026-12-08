@@ -1,0 +1,557 @@
+{
+ "id": 3,
+ "unit": "Unit 1: The Role of ICT in Our Lives",
+ "title": "Lesson 3: Operating Systems",
+ "pages": "Booklet pp. 11-14; Weekly Assessment Week 3 and Week 7 (Second Test)",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "Applications are software",
+   "points": [
+    "When you type a report, make spreadsheets or play games, you use applications.",
+    "**Microsoft Word**: for typing and editing text, like school reports. Example: a teacher typing a final test paper.",
+    "**Microsoft Excel**: for making **spreadsheets** and doing math calculations. Example: managing student marks and class averages.",
+    "**Microsoft PowerPoint**: for building slide **presentations**."
+   ]
+  },
+  {
+   "heading": "What does the Operating System (OS) do?",
+   "points": [
+    "Applications **cannot control the computer's hardware by themselves**.",
+    "The **Operating System** (for example **Windows**) is **system software**. It sits in the middle.",
+    "It **receives instructions** from applications.",
+    "It **sends commands to the CPU**.",
+    "The OS works **in the background**."
+   ]
+  },
+  {
+   "heading": "What does the CPU do?",
+   "points": [
+    "The **Central Processing Unit (CPU)** is an important **hardware** part.",
+    "It **processes data**, does math and logic instructions, and sends the output to the **screen**."
+   ]
+  },
+  {
+   "heading": "Example: typing a letter",
+   "points": [
+    "1. You press a key on the **keyboard**.",
+    "2. **Microsoft Word** asks the **OS** to process it.",
+    "3. **Windows** tells the **CPU**.",
+    "4. The **CPU** processes the key and the letter appears on the **monitor**."
+   ]
+  },
+  {
+   "heading": "Important rule: save your work often!",
+   "points": [
+    "If an app crashes or freezes before Windows tells the CPU to write your data to memory, your **unsaved work is lost for good**."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Microsoft Word is an example of an operating system.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "The CPU controls how data is processed inside the computer.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Windows is a type of system software.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "There is no need to save work continuously while typing.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "The operating system communicates with the CPU to process user requests.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Microsoft Excel is an example of ..................",
+   "choices": [
+    "Hardware",
+    "Scanner",
+    "Operating system",
+    "Software"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The hardware component responsible for processing data is the ...",
+   "choices": [
+    "CPU",
+    "Printer",
+    "Screen",
+    "Mouse"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "An example of an operating system is ..................",
+   "choices": [
+    "Word",
+    "Excel",
+    "Windows",
+    "PowerPoint"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Software asks the ........ to open and run applications on the device.",
+   "choices": [
+    "Printer",
+    "Operating System",
+    "Screen",
+    "Mouse"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "PowerPoint is used to create ..................",
+   "choices": [
+    "Spreadsheets",
+    "Presentations",
+    "Text reports",
+    "System files"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "CPU",
+    "saving",
+    "Word",
+    "Operating System",
+    "Hardware"
+   ],
+   "text": "The CPU is part of the computer's .................. components.",
+   "answer": "Hardware"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "CPU",
+    "saving",
+    "Word",
+    "Operating System",
+    "Hardware"
+   ],
+   "text": "Microsoft .................. is used for text editing and writing reports.",
+   "answer": "Word"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "CPU",
+    "saving",
+    "Word",
+    "Operating System",
+    "Hardware"
+   ],
+   "text": "The .................. communicates with the CPU to process incoming data.",
+   "answer": "Operating System"
+  },
+  {
+   "id": "b1-q3-4",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "CPU",
+    "saving",
+    "Word",
+    "Operating System",
+    "Hardware"
+   ],
+   "text": "Software sends instructions to the .................. to execute user commands.",
+   "answer": "Operating System"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "The CPU is classified as a physical hardware component.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Excel is mainly used for creating video files.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Applications request the operating system to execute commands on hardware.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Software failures can lead to data loss if work is not saved.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Windows manages background communication between applications and the CPU.",
+   "answer": true
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Software designed for typing reports and essays is ..................",
+   "choices": [
+    "Windows",
+    "CPU",
+    "Excel",
+    "Microsoft Word"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The central processing unit is abbreviated as ..................",
+   "choices": [
+    "CPU",
+    "OS",
+    "GPS",
+    "RAM"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Presentation software (PowerPoint) is classified as ..................",
+   "choices": [
+    "Hardware",
+    "Input unit",
+    "Software",
+    "Output unit"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Operating systems work in the .................. to coordinate tasks.",
+   "choices": [
+    "Printer",
+    "Background",
+    "Speaker",
+    "Keyboard"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Upon receiving commands, the CPU displays output text on the ....",
+   "choices": [
+    "Screen",
+    "Printer",
+    "Keyboard",
+    "Microphone"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Word",
+    "presentation",
+    "Windows",
+    "Processing",
+    "Saving"
+   ],
+   "text": "Microsoft .................. is a popular text application.",
+   "answer": "Word"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Word",
+    "presentation",
+    "Windows",
+    "Processing",
+    "Saving"
+   ],
+   "text": ".................. is one of the most widely used operating systems.",
+   "answer": "Windows"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Word",
+    "presentation",
+    "Windows",
+    "Processing",
+    "Saving"
+   ],
+   "text": "The CPU controls data .................. inside computer systems.",
+   "answer": "Processing"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Word",
+    "presentation",
+    "Windows",
+    "Processing",
+    "Saving"
+   ],
+   "text": "Continuous .................. of files protects your work against software crashes.",
+   "answer": "Saving"
+  },
+  {
+   "id": "w3-t1-1",
+   "source": "Weekly Assessment - Week 3, First Test",
+   "type": "mcq",
+   "text": "The ……………….. receive data from the operating system.",
+   "choices": [
+    "keyboard",
+    "central processing unit (CPU)",
+    "screen",
+    "word program"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w3-t1-2",
+   "source": "Weekly Assessment - Week 3, First Test",
+   "type": "mcq",
+   "text": "The…………….. is considered one of the operating systems.",
+   "choices": [
+    "Google",
+    "windows",
+    "power point",
+    "word"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w3-t2-1",
+   "source": "Weekly Assessment - Week 3, Second Test",
+   "type": "mcq",
+   "text": "…………… program is used to type and format text and insert photos.",
+   "choices": [
+    "Google chrome",
+    "Word",
+    "Windows",
+    "Power point"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w3-t2-2",
+   "source": "Weekly Assessment - Week 3, Second Test",
+   "type": "mcq",
+   "text": "……………… is from the essential programs to run the computer.",
+   "choices": [
+    "Google chrome",
+    "operating system",
+    "Microsoft word",
+    "power point"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w3-t3-1",
+   "source": "Weekly Assessment - Week 3, Third Test",
+   "type": "mcq",
+   "text": "The central processing unit (CPU) is used to process …………………",
+   "choices": [
+    "keyboard",
+    "data",
+    "screen",
+    "mouse"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w3-t3-2",
+   "source": "Weekly Assessment - Week 3, Third Test",
+   "type": "mcq",
+   "text": "The operating system receives …………… from central processing unit (CPU) then displays them on screen.",
+   "choices": [
+    "keyboard",
+    "information",
+    "mouse",
+    "printer"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w3-hw-1",
+   "source": "Weekly Assessment - Week 3, Homework",
+   "type": "mcq",
+   "text": "The …………………. application is one of the programs that used to browse the internet.",
+   "choices": [
+    "Windows",
+    "Google chrome",
+    "Power point",
+    "Word"
+   ],
+   "answer": 1,
+   "flag": "Browsers are not covered in the booklet's Lesson 3; answer from teacher model answers."
+  },
+  {
+   "id": "w3-hw-2",
+   "source": "Weekly Assessment - Week 3, Homework",
+   "type": "mcq",
+   "text": "…………… is from the computer component that responsible to control data and process them.",
+   "choices": [
+    "keyboard",
+    "central processing unit (CPU)",
+    "operating system",
+    "word program"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w7-t2-1",
+   "source": "Weekly Assessment - Week 7, Second Test",
+   "type": "tf",
+   "text": "CPU receive the data from operating system.",
+   "answer": true
+  },
+  {
+   "id": "w7-t2-2",
+   "source": "Weekly Assessment - Week 7, Second Test",
+   "type": "tf",
+   "text": "Power point program is one of the operating system programs.",
+   "answer": false
+  },
+  {
+   "id": "w3-w1",
+   "source": "Weekly Assessment - Week 3, First Test (written Q1)",
+   "type": "written",
+   "scored": false,
+   "text": "How does the operating system interact with the central processing unit (CPU) when it receives data?",
+   "model_answer": "When the operating system receives input/data from the user, it sends this data to the CPU. The CPU processes the data and converts it into information, which it then sends back to the operating system to display on the screen."
+  },
+  {
+   "id": "w3-w2",
+   "source": "Weekly Assessment - Week 3, First Test (written Q2)",
+   "type": "written",
+   "scored": false,
+   "text": "Define the operating system, give an example?",
+   "model_answer": "The Operating System (OS) is the essential software that controls and manages computer hardware and runs software applications. Example: Microsoft Windows."
+  },
+  {
+   "id": "w3-w3",
+   "source": "Weekly Assessment - Week 3, Second Test (written Q1)",
+   "type": "written",
+   "scored": false,
+   "text": "What is the program used to write and format text and insert images?",
+   "model_answer": "Microsoft Word (Word processing program)."
+  },
+  {
+   "id": "w3-w4",
+   "source": "Weekly Assessment - Week 3, Second Test (written Q2)",
+   "type": "written",
+   "scored": false,
+   "text": "What is the importance of operating system (as windows) for the computer?",
+   "model_answer": "It operates the computer, manages memory and hardware devices, runs user applications, and provides a user-friendly interface."
+  },
+  {
+   "id": "w3-w5",
+   "source": "Weekly Assessment - Week 3, Third Test (written Q1)",
+   "type": "written",
+   "scored": false,
+   "text": "What is the program used to browse the internet?",
+   "model_answer": "Web Browser (e.g., Google Chrome, Microsoft Edge, Mozilla Firefox).",
+   "flag": "Not covered in booklet Lesson 3."
+  },
+  {
+   "id": "w3-w6",
+   "source": "Weekly Assessment - Week 3, Third Test (written Q2)",
+   "type": "written",
+   "scored": false,
+   "text": "What is the responsible component for processing and controlling data inside the computer?",
+   "model_answer": "Central Processing Unit (CPU)."
+  },
+  {
+   "id": "w3-w7",
+   "source": "Weekly Assessment - Week 3, Homework (written Q1)",
+   "type": "written",
+   "scored": false,
+   "text": "Mention the program used to browse the internet and explain its main function?",
+   "model_answer": "Google Chrome (Web Browser). Its main function is to allow users to navigate, browse websites, search, and access information on the World Wide Web.",
+   "flag": "Not covered in booklet Lesson 3."
+  },
+  {
+   "id": "w3-w8",
+   "source": "Weekly Assessment - Week 3, Homework (written Q2)",
+   "type": "written",
+   "scored": false,
+   "text": "Which part is responsible for processing and controlling data within the computer? And what is its importance?",
+   "model_answer": "The Central Processing Unit (CPU). Its importance is that it serves as the ... (model answer is cut off in the source PDF)",
+   "flag": "Model answer truncated in source; awaiting full text."
+  }
+ ],
+ "notes": [
+  "Excluded (cut off in scan): Booklet Model 1 Q3 item 5 ('... your work frequently prevents losing data during system ...').",
+  "Written questions are shown as unscored 'Think & Write' cards (default chosen; teacher may change).",
+  "Model 1 Q3 item 4 answer set to Operating System per booklet text."
+ ]
+}

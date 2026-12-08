@@ -1,0 +1,936 @@
+{
+ "id": 14,
+ "unit": "Final Practice",
+ "title": "Final Practice: Comprehensive Practice Exams",
+ "pages": "Booklet pp. 57-62 (Models 1-6)",
+ "status": {
+  "approval": "Models 1-6 approved (Models 7-10 not included, by teacher decision)"
+ },
+ "summary": [
+  {
+   "heading": "Review time!",
+   "points": [
+    "These questions mix ideas from **all the lessons**.",
+    "They help you remember what you learned.",
+    "Take your time. Every try helps you learn!"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "p1-q1-1",
+   "source": "Practice Exam - Model 1, Question 1",
+   "type": "tf",
+   "text": "A magnetometer measures magnetic fields to locate underground metals.",
+   "answer": true
+  },
+  {
+   "id": "p1-q1-2",
+   "source": "Practice Exam - Model 1, Question 1",
+   "type": "tf",
+   "text": "The computer monitor and audio speakers are hardware input devices.",
+   "answer": false
+  },
+  {
+   "id": "p1-q1-3",
+   "source": "Practice Exam - Model 1, Question 1",
+   "type": "tf",
+   "text": "Windows acts as an intermediary bridge between software and the CPU.",
+   "answer": true
+  },
+  {
+   "id": "p1-q1-4",
+   "source": "Practice Exam - Model 1, Question 1",
+   "type": "tf",
+   "text": "Sharing your home address and school name with online strangers is safe.",
+   "answer": false
+  },
+  {
+   "id": "p1-q1-5",
+   "source": "Practice Exam - Model 1, Question 1",
+   "type": "tf",
+   "text": "Staring continuously at screens can cause severe headaches and eye strain.",
+   "answer": true
+  },
+  {
+   "id": "p1-q2-1",
+   "source": "Practice Exam - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To detect buried features underground and generate 3D images, use the",
+   "choices": [
+    "Rover C4",
+    "GPS",
+    "Microphone",
+    "Magnetometer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p1-q2-2",
+   "source": "Practice Exam - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The device converting written text into audible speech for non-verbal users is the ..................",
+   "choices": [
+    "Printer",
+    "Ground radar",
+    "Speech synthesizer",
+    "Mouse"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "p1-q2-3",
+   "source": "Practice Exam - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To search for a text report saved on a computer, check the folder named",
+   "choices": [
+    "Downloads",
+    "Documents",
+    "Pictures",
+    "Videos"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "p1-q2-4",
+   "source": "Practice Exam - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To stop an online bully from sending offensive messages, you should do a ..................",
+   "choices": [
+    "Download",
+    "Save",
+    "Tag",
+    "Block"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "p1-q2-5",
+   "source": "Practice Exam - Model 1, Question 2",
+   "type": "mcq",
+   "text": "A strong password must contain at least 8 characters including ...............",
+   "choices": [
+    "Only letters",
+    "Letters, numbers, and symbols",
+    "Personal birthdates",
+    "Only digits"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "p1-q3-1",
+   "source": "Practice Exam - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Identity",
+    "Hardware",
+    "Antivirus",
+    "Bar chart",
+    "Links"
+   ],
+   "text": "Keyboards, mice, and screens are tangible parts known as ...................",
+   "answer": "Hardware"
+  },
+  {
+   "id": "p1-q3-2",
+   "source": "Practice Exam - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Identity",
+    "Hardware",
+    "Antivirus",
+    "Bar chart",
+    "Links"
+   ],
+   "text": "Comparing population figures between two cities is best visualized using a ...................",
+   "answer": "Bar chart"
+  },
+  {
+   "id": "p1-q3-3",
+   "source": "Practice Exam - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Identity",
+    "Hardware",
+    "Antivirus",
+    "Bar chart",
+    "Links"
+   ],
+   "text": "Safe internet browsing requires avoiding clicks on suspicious ...................",
+   "answer": "Links"
+  },
+  {
+   "id": "p1-q3-4",
+   "source": "Practice Exam - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Identity",
+    "Hardware",
+    "Antivirus",
+    "Bar chart",
+    "Links"
+   ],
+   "text": "Impersonating someone's email and profile is categorized as .......... theft.",
+   "answer": "Identity"
+  },
+  {
+   "id": "p2-q1-1",
+   "source": "Practice Exam - Model 2, Question 1",
+   "type": "tf",
+   "text": "Ground-Penetrating Radar searches for buried objects beneath the soil.",
+   "answer": true
+  },
+  {
+   "id": "p2-q1-2",
+   "source": "Practice Exam - Model 2, Question 1",
+   "type": "tf",
+   "text": "Touchscreen displays operate as both input and output hardware units.",
+   "answer": true
+  },
+  {
+   "id": "p2-q1-3",
+   "source": "Practice Exam - Model 2, Question 1",
+   "type": "tf",
+   "text": "Screen magnification software helps individuals with hearing impairments.",
+   "answer": false
+  },
+  {
+   "id": "p2-q1-4",
+   "source": "Practice Exam - Model 2, Question 1",
+   "type": "tf",
+   "text": "The Block option prevents cyberbullies from messaging or viewing your profile.",
+   "answer": true
+  },
+  {
+   "id": "p2-q1-5",
+   "source": "Practice Exam - Model 2, Question 1",
+   "type": "tf",
+   "text": "Using one single password for all online accounts provides high digital security.",
+   "answer": false
+  },
+  {
+   "id": "p2-q2-1",
+   "source": "Practice Exam - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The hardware peripheral used to record audio into a computer is the .......",
+   "choices": [
+    "Speaker",
+    "Screen",
+    "Printer",
+    "Microphone"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "p2-q2-2",
+   "source": "Practice Exam - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The application used for processing statistical data and building charts is",
+   "choices": [
+    "Microsoft Word",
+    "Microsoft Excel",
+    "Windows",
+    "GPS"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "p2-q2-3",
+   "source": "Practice Exam - Model 2, Question 2",
+   "type": "mcq",
+   "text": "To search the web using an image file instead of typed keywords, click",
+   "choices": [
+    "Camera icon",
+    "Printer button",
+    "Microphone button",
+    "Speaker icon"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p2-q2-4",
+   "source": "Practice Exam - Model 2, Question 2",
+   "type": "mcq",
+   "text": "When encountering a security warning on a website, you should immediately ..................",
+   "choices": [
+    "Keep browsing",
+    "Download all files",
+    "Inform an adult and leave",
+    "Forward the link"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "p2-q2-5",
+   "source": "Practice Exam - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Instant live video and audio interaction between smart devices is called ...",
+   "choices": [
+    "Video Chat",
+    "Regular Mail",
+    "Hardware Scanning",
+    "Data Chart"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p2-q3-1",
+   "source": "Practice Exam - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Router",
+    "Prosthetics",
+    "Cybercrime",
+    "Quotation",
+    "Tag"
+   ],
+   "text": "Artificial limbs known as .................. restore mobility for amputees.",
+   "answer": "Prosthetics"
+  },
+  {
+   "id": "p2-q3-2",
+   "source": "Practice Exam - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Router",
+    "Prosthetics",
+    "Cybercrime",
+    "Quotation",
+    "Tag"
+   ],
+   "text": "Restarting the Wi-Fi ......... resolves home internet connectivity problems.",
+   "answer": "Router"
+  },
+  {
+   "id": "p2-q3-3",
+   "source": "Practice Exam - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Router",
+    "Prosthetics",
+    "Cybercrime",
+    "Quotation",
+    "Tag"
+   ],
+   "text": "Identifying a classmate in a shared photo is done via the ............ feature.",
+   "answer": "Tag"
+  },
+  {
+   "id": "p2-q3-4",
+   "source": "Practice Exam - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Router",
+    "Prosthetics",
+    "Cybercrime",
+    "Quotation",
+    "Tag"
+   ],
+   "text": "Searching for an exact phrase requires enclosing words inside .................. marks.",
+   "answer": "Quotation"
+  },
+  {
+   "id": "p3-q1-1",
+   "source": "Practice Exam - Model 3, Question 1",
+   "type": "tf",
+   "text": "GPS relies on satellite connections to determine geographical locations.",
+   "answer": true
+  },
+  {
+   "id": "p3-q1-2",
+   "source": "Practice Exam - Model 3, Question 1",
+   "type": "tf",
+   "text": "Microsoft PowerPoint is software specialized in creating interactive slide shows.",
+   "answer": true
+  },
+  {
+   "id": "p3-q1-3",
+   "source": "Practice Exam - Model 3, Question 1",
+   "type": "tf",
+   "text": "Typing file names into the desktop Search Box helps locate misplaced documents.",
+   "answer": true
+  },
+  {
+   "id": "p3-q1-4",
+   "source": "Practice Exam - Model 3, Question 1",
+   "type": "tf",
+   "text": "Content filters allow users to block inappropriate video streaming.",
+   "answer": true
+  },
+  {
+   "id": "p3-q1-5",
+   "source": "Practice Exam - Model 3, Question 1",
+   "type": "tf",
+   "text": "Visiting blocked websites is completely safe and delivers reliable scientific facts.",
+   "answer": false
+  },
+  {
+   "id": "p3-q2-1",
+   "source": "Practice Exam - Model 3, Question 2",
+   "type": "mcq",
+   "text": "To force-close frozen, unresponsive software on Windows, press the keys ............",
+   "choices": [
+    "Ctrl + C",
+    "Shift + Enter",
+    "Ctrl + Alt + Del",
+    "Alt + Space"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "p3-q2-2",
+   "source": "Practice Exam - Model 3, Question 2",
+   "type": "mcq",
+   "text": "To exclude a term from web search results, place the symbol .................. before it.",
+   "choices": [
+    "(-)",
+    "(+)",
+    "(\" \")",
+    "(*)"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p3-q2-3",
+   "source": "Practice Exam - Model 3, Question 2",
+   "type": "mcq",
+   "text": "Repeatedly receiving mean or offensive messages over the internet is called ...............",
+   "choices": [
+    "Smart search",
+    "Identity theft",
+    "Digital safety",
+    "Cyberbullying"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "p3-q2-4",
+   "source": "Practice Exam - Model 3, Question 2",
+   "type": "mcq",
+   "text": "Which of the following examples represents a strong, complex password?",
+   "choices": [
+    "12345678",
+    "Ta@#9045",
+    "egypt2020",
+    "password"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "p3-q2-5",
+   "source": "Practice Exam - Model 3, Question 2",
+   "type": "mcq",
+   "text": "Effective advertising posters require choosing legible text and using consistent font ..................",
+   "choices": [
+    "Sizing",
+    "Blurring",
+    "Dimming",
+    "Crowding"
+   ],
+   "answer": 0,
+   "flag": "Wording adjusted by teacher: 'matching font' changed to 'using consistent font'."
+  },
+  {
+   "id": "p3-q3-1",
+   "source": "Practice Exam - Model 3, Question 3",
+   "type": "fill",
+   "bank": [
+    "Privacy",
+    "Collected",
+    "Magnification",
+    "Sources",
+    "User"
+   ],
+   "text": "Low-vision individuals read computer screens using screen .................. software.",
+   "answer": "Magnification"
+  },
+  {
+   "id": "p3-q3-2",
+   "source": "Practice Exam - Model 3, Question 3",
+   "type": "fill",
+   "bank": [
+    "Privacy",
+    "Collected",
+    "Magnification",
+    "Sources",
+    "User"
+   ],
+   "text": "The human ................ is the most vital component in a computer system.",
+   "answer": "User"
+  },
+  {
+   "id": "p3-q3-3",
+   "source": "Practice Exam - Model 3, Question 3",
+   "type": "fill",
+   "bank": [
+    "Privacy",
+    "Collected",
+    "Magnification",
+    "Sources",
+    "User"
+   ],
+   "text": "Excel software enables users to analyze and chart numerical data after being ...................",
+   "answer": "Collected"
+  },
+  {
+   "id": "p3-q3-4",
+   "source": "Practice Exam - Model 3, Question 3",
+   "type": "fill",
+   "bank": [
+    "Privacy",
+    "Collected",
+    "Magnification",
+    "Sources",
+    "User"
+   ],
+   "text": "Good scientific practice requires attributing facts to original information ............",
+   "answer": "Sources"
+  },
+  {
+   "id": "p4-q1-1",
+   "source": "Practice Exam - Model 4, Question 1",
+   "type": "tf",
+   "text": "Drones assist explorers by taking low-altitude photos of hard-to-reach sites.",
+   "answer": true
+  },
+  {
+   "id": "p4-q1-2",
+   "source": "Practice Exam - Model 4, Question 1",
+   "type": "tf",
+   "text": "The CPU is the internal hardware part that manages data processing tasks.",
+   "answer": true
+  },
+  {
+   "id": "p4-q1-3",
+   "source": "Practice Exam - Model 4, Question 1",
+   "type": "tf",
+   "text": "Web files downloaded from browsers are automatically placed in Documents.",
+   "answer": false
+  },
+  {
+   "id": "p4-q1-4",
+   "source": "Practice Exam - Model 4, Question 1",
+   "type": "tf",
+   "text": "E-mail and direct messages are valid means for digital communication.",
+   "answer": true
+  },
+  {
+   "id": "p4-q1-5",
+   "source": "Practice Exam - Model 4, Question 1",
+   "type": "tf",
+   "text": "Antivirus tools are only used to delete games from mobile phones.",
+   "answer": false
+  },
+  {
+   "id": "p4-q2-1",
+   "source": "Practice Exam - Model 4, Question 2",
+   "type": "mcq",
+   "text": "The tool that measures magnetic fields to locate buried iron objects is the ..................",
+   "choices": [
+    "GPS",
+    "Magnetometer",
+    "Ground radar",
+    "Monitor"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "p4-q2-2",
+   "source": "Practice Exam - Model 4, Question 2",
+   "type": "mcq",
+   "text": "Medical hearing aids are assistive devices designed for individuals with ...",
+   "choices": [
+    "Hearing loss",
+    "Visual impairment",
+    "Motor issues",
+    "Speech difficulties"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p4-q2-3",
+   "source": "Practice Exam - Model 4, Question 2",
+   "type": "mcq",
+   "text": "Photos transferred from cameras to computers are stored inside the folder named .............",
+   "choices": [
+    "Documents",
+    "Downloads",
+    "Videos",
+    "Pictures"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "p4-q2-4",
+   "source": "Practice Exam - Model 4, Question 2",
+   "type": "mcq",
+   "text": "To force a search engine to include terms it normally ignores, add the symbol ..................",
+   "choices": [
+    "(-)",
+    "(#)",
+    "(@)",
+    "(+)"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "p4-q2-5",
+   "source": "Practice Exam - Model 4, Question 2",
+   "type": "mcq",
+   "text": "Citing sources in school research projects guarantees that reports are .....",
+   "choices": [
+    "Reliable",
+    "Rejected",
+    "Harmful",
+    "Corrupted"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p4-q3-1",
+   "source": "Practice Exam - Model 4, Question 3",
+   "type": "fill",
+   "bank": [
+    "Camera",
+    "8 characters",
+    "Reliable",
+    "Software",
+    "Update"
+   ],
+   "text": "Applications and operating systems belong to the category of ...................",
+   "answer": "Software"
+  },
+  {
+   "id": "p4-q3-2",
+   "source": "Practice Exam - Model 4, Question 3",
+   "type": "fill",
+   "bank": [
+    "Camera",
+    "8 characters",
+    "Reliable",
+    "Software",
+    "Update"
+   ],
+   "text": "If an application crashes or fails to open, install the latest app ...................",
+   "answer": "Update"
+  },
+  {
+   "id": "p4-q3-3",
+   "source": "Practice Exam - Model 4, Question 3",
+   "type": "fill",
+   "bank": [
+    "Camera",
+    "8 characters",
+    "Reliable",
+    "Software",
+    "Update"
+   ],
+   "text": "To protect devices from viruses, download files only from ......... websites.",
+   "answer": "Reliable"
+  },
+  {
+   "id": "p4-q3-4",
+   "source": "Practice Exam - Model 4, Question 3",
+   "type": "fill",
+   "bank": [
+    "Camera",
+    "8 characters",
+    "Reliable",
+    "Software",
+    "Update"
+   ],
+   "text": "A safe, strong password must never be shorter than .................. in length.",
+   "answer": "8 characters"
+  },
+  {
+   "id": "p5-q1-1",
+   "source": "Practice Exam - Model 5, Question 1",
+   "type": "tf",
+   "text": "Explorers use GPS to pinpoint exact coordinates before starting excavation.",
+   "answer": true
+  },
+  {
+   "id": "p5-q1-2",
+   "source": "Practice Exam - Model 5, Question 1",
+   "type": "tf",
+   "text": "Audio speakers are classified as primary data input devices.",
+   "answer": false
+  },
+  {
+   "id": "p5-q1-3",
+   "source": "Practice Exam - Model 5, Question 1",
+   "type": "tf",
+   "text": "Assistive technology fosters self-reliance among people of determination.",
+   "answer": true
+  },
+  {
+   "id": "p5-q1-4",
+   "source": "Practice Exam - Model 5, Question 1",
+   "type": "tf",
+   "text": "Digital viruses cannot cause system damage or track personal information.",
+   "answer": false
+  },
+  {
+   "id": "p5-q1-5",
+   "source": "Practice Exam - Model 5, Question 1",
+   "type": "tf",
+   "text": "Password managers help users create and store unique security credentials.",
+   "answer": true
+  },
+  {
+   "id": "p5-q2-1",
+   "source": "Practice Exam - Model 5, Question 2",
+   "type": "mcq",
+   "text": "The hardware output peripheral used to print documents on physical paper is the ..................",
+   "choices": [
+    "Mouse",
+    "Scanner",
+    "Printer",
+    "Microphone"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "p5-q2-2",
+   "source": "Practice Exam - Model 5, Question 2",
+   "type": "mcq",
+   "text": "The recommended first step when an application freezes or fails to respond is ..................",
+   "choices": [
+    "Buying a new PC",
+    "Unplugging power",
+    "Formatting disks",
+    "Restarting the device"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "p5-q2-3",
+   "source": "Practice Exam - Model 5, Question 2",
+   "type": "mcq",
+   "text": "Kid-friendly search engines filter internet results based on the child's ....",
+   "choices": [
+    "Age",
+    "Network speed",
+    "Monitor size",
+    "PC model"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p5-q2-4",
+   "source": "Practice Exam - Model 5, Question 2",
+   "type": "mcq",
+   "text": "Identity thieves attempt to steal private details such as your ..................",
+   "choices": [
+    "Book title",
+    "Full name and address",
+    "Weather forecast",
+    "Class timetable"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "p5-q2-5",
+   "source": "Practice Exam - Model 5, Question 2",
+   "type": "mcq",
+   "text": "Presenting digital research using slide transitions and audio effects is done via ..................",
+   "choices": [
+    "Microsoft PowerPoint",
+    "Antivirus software",
+    "Microsoft Excel",
+    "GPS receiver"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p5-q3-1",
+   "source": "Practice Exam - Model 5, Question 3",
+   "type": "fill",
+   "bank": [
+    "Output",
+    "Parental",
+    "Braille",
+    "Personal",
+    "Radar"
+   ],
+   "text": "Ground-Penetrating .................. locates buried objects beneath the Earth's surface.",
+   "answer": "Radar"
+  },
+  {
+   "id": "p5-q3-2",
+   "source": "Practice Exam - Model 5, Question 3",
+   "type": "fill",
+   "bank": [
+    "Output",
+    "Parental",
+    "Braille",
+    "Personal",
+    "Radar"
+   ],
+   "text": "Computer screens and audio speakers are classified as .................. units.",
+   "answer": "Output"
+  },
+  {
+   "id": "p5-q3-3",
+   "source": "Practice Exam - Model 5, Question 3",
+   "type": "fill",
+   "bank": [
+    "Output",
+    "Parental",
+    "Braille",
+    "Personal",
+    "Radar"
+   ],
+   "text": "Visually impaired users read digital text via tactile raised dots on a .................. display.",
+   "answer": "Braille"
+  },
+  {
+   "id": "p6-q1-1",
+   "source": "Practice Exam - Model 6, Question 1",
+   "type": "tf",
+   "text": "Satellite imagery helps archaeologists survey broad geographical regions.",
+   "answer": true
+  },
+  {
+   "id": "p6-q1-2",
+   "source": "Practice Exam - Model 6, Question 1",
+   "type": "tf",
+   "text": "A computer mouse is an output hardware peripheral used to view documents.",
+   "answer": false
+  },
+  {
+   "id": "p6-q1-3",
+   "source": "Practice Exam - Model 6, Question 1",
+   "type": "tf",
+   "text": "Windows transmits commands from software directly to the CPU.",
+   "answer": true
+  },
+  {
+   "id": "p6-q1-4",
+   "source": "Practice Exam - Model 6, Question 1",
+   "type": "tf",
+   "text": "Always ask friends for their permission before tagging them in posts.",
+   "answer": true
+  },
+  {
+   "id": "p6-q1-5",
+   "source": "Practice Exam - Model 6, Question 1",
+   "type": "tf",
+   "text": "All search results displayed by Google are 100% verified and accurate.",
+   "answer": false
+  },
+  {
+   "id": "p6-q2-1",
+   "source": "Practice Exam - Model 6, Question 2",
+   "type": "mcq",
+   "text": "Aerial photographs of historical sites are captured from high altitudes by ..",
+   "choices": [
+    "Satellites",
+    "Magnetometers",
+    "Ground radar",
+    "Audio speakers"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p6-q2-2",
+   "source": "Practice Exam - Model 6, Question 2",
+   "type": "mcq",
+   "text": "The hardware component in charge of processing data and performing calculations is the ..................",
+   "choices": [
+    "Screen",
+    "Mouse",
+    "Printer",
+    "CPU"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "p6-q2-3",
+   "source": "Practice Exam - Model 6, Question 2",
+   "type": "mcq",
+   "text": "Sports balls that emit sounds are assistive tools designed for athletes with ..................",
+   "choices": [
+    "Visual impairment",
+    "Hearing issues",
+    "Speech problems",
+    "Memory loss"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p6-q2-4",
+   "source": "Practice Exam - Model 6, Question 2",
+   "type": "mcq",
+   "text": "Video recordings captured on your computer are located in the folder named ..................",
+   "choices": [
+    "Documents",
+    "Downloads",
+    "Videos",
+    "Pictures"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "p6-q2-5",
+   "source": "Practice Exam - Model 6, Question 2",
+   "type": "mcq",
+   "text": "To search for an exact phrase with precise word ordering, enclose text in",
+   "choices": [
+    "Plus ++",
+    "Quotation \" \"",
+    "Minus signs --",
+    "Square brackets"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "p6-q3-1",
+   "source": "Practice Exam - Model 6, Question 3",
+   "type": "fill",
+   "bank": [
+    "Password",
+    "Excel",
+    "References",
+    "Block",
+    "Survey"
+   ],
+   "text": "Collecting public opinions on a specific topic is conducted through a ........",
+   "answer": "Survey"
+  },
+  {
+   "id": "p6-q3-2",
+   "source": "Practice Exam - Model 6, Question 3",
+   "type": "fill",
+   "bank": [
+    "Password",
+    "Excel",
+    "References",
+    "Block",
+    "Survey"
+   ],
+   "text": "Bar charts can be generated instantly from numerical tables using Microsoft ...................",
+   "answer": "Excel"
+  },
+  {
+   "id": "p6-q3-3",
+   "source": "Practice Exam - Model 6, Question 3",
+   "type": "fill",
+   "bank": [
+    "Password",
+    "Excel",
+    "References",
+    "Block",
+    "Survey"
+   ],
+   "text": "Online harassment can be stopped by applying a profile .................. on the offender.",
+   "answer": "Block"
+  }
+ ],
+ "notes": [
+  "Teacher rule: delete any item that is cut off or incomplete in the scan (no asking).",
+  "Touchscreen = both input and output (teacher decision).",
+  "Model 3 Q2 item 5 reworded by teacher; Model 3 Q3 item 5 deleted (clipped).",
+  "Models 7-10 skipped by teacher decision."
+ ]
+}

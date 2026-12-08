@@ -1,0 +1,450 @@
+{
+ "id": 8,
+ "unit": "Unit 2: Digital Safety and Security Precautions",
+ "title": "Lesson 2: Correct and Ethical Use of Information Technology",
+ "pages": "Booklet pp. 31-35; Weekly Assessment Week 9",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "Using ICT in the right way",
+   "points": [
+    "ICT tools are wonderful. We must use them in a **healthy, safe and ethical** way. (Ethical means doing the right thing.)"
+   ]
+  },
+  {
+   "heading": "1. Tagging people",
+   "points": [
+    "To **tag** someone means to **name their profile** in a post, photo or video. Anyone who can see your post can see who is tagged.",
+    "Before you tag, think: Am I **respectful**? Could it **embarrass** my friend?",
+    "**Rule:** always **ask your friends for permission** before tagging them."
+   ]
+  },
+  {
+   "heading": "2. Say where your information came from (citing sources)",
+   "points": [
+    "Always **credit** the **original source** of information.",
+    "This matters when you share facts or add facts to a **PowerPoint** presentation.",
+    "Example: add a last slide called \"References\" with the website or book name."
+   ]
+  },
+  {
+   "heading": "3. Respect the law and avoid blocked sites",
+   "points": [
+    "**Never visit blocked or banned websites.**",
+    "They often have **wrong, unethical, unsuitable or harmful** content.",
+    "**Ask your teacher or a family member** before opening a new or unknown website.",
+    "Example: a search leads to a blocked game website. Close it right away and tell your teacher."
+   ]
+  },
+  {
+   "heading": "Good effects of ICT",
+   "points": [
+    "You can find any information, knowledge or learning material.",
+    "Example: finding a definition or a history fact quickly for homework."
+   ]
+  },
+  {
+   "heading": "Bad effects of ICT",
+   "points": [
+    "You may see **disturbing or unpleasant content**.",
+    "Too much screen time can cause **eye strain** and **headaches**.",
+    "Google doesn't always give **correct** answers. You must **check** information."
+   ]
+  },
+  {
+   "heading": "Advice",
+   "points": [
+    "Use ICT tools **wisely, responsibly and ethically**.",
+    "**Take breaks** from screens, **stay active**, and spend **real time** with family and friends."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "You should ask your friends for permission before tagging them in a post.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "There is no need to cite sources when presenting a PowerPoint slide.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Excessive screen time can cause headaches and eye strain.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "All search results displayed by Google are always accurate and correct.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Blocked websites may expose you to harmful and unethical content.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Identifying a person in a post or photo is called ..................",
+   "choices": [
+    "Virus",
+    "Download",
+    "Tag",
+    "File"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To avoid eye strain and physical headaches from screens, you should ............",
+   "choices": [
+    "Play more hours",
+    "Take breaks",
+    "Dim lights fully",
+    "Visit blocked sites"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "You should consult a teacher or parent before accessing ................",
+   "choices": [
+    "Blocked websites",
+    "Word software",
+    "Clock settings",
+    "Personal folders"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "A major positive effect of ICT tools is accessing information ............",
+   "choices": [
+    "With one click",
+    "With high eye strain",
+    "With headaches",
+    "With wrong facts"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Attributing gathered information to its original source is ..................",
+   "choices": [
+    "Harmful",
+    "Illegal",
+    "Dangerous",
+    "Responsible"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tag",
+    "Sources",
+    "Break",
+    "One click",
+    "Harmful"
+   ],
+   "text": "Technology lets you access useful information with just .................. of a button.",
+   "answer": "One click"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tag",
+    "Sources",
+    "Break",
+    "One click",
+    "Harmful"
+   ],
+   "text": "Always ask your friends before adding a ................ on their pictures.",
+   "answer": "Tag"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tag",
+    "Sources",
+    "Break",
+    "One click",
+    "Harmful"
+   ],
+   "text": "Research facts must always be attributed to original ...................",
+   "answer": "Sources"
+  },
+  {
+   "id": "b1-q3-4",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Tag",
+    "Sources",
+    "Break",
+    "One click",
+    "Harmful"
+   ],
+   "text": "Banned websites expose users to inaccurate and .............. content.",
+   "answer": "Harmful"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Tagging a user allows anyone with access to your post to identify them.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Blocked websites are safe resources for school research projects.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Taking breaks helps you stay active and socially engaged with family.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Technology has positive impacts only and never causes any negative effects.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Respecting the law means avoiding websites that publish harmful material.",
+   "answer": true
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "If you encounter disturbing content online, you should immediately ..",
+   "choices": [
+    "Share it",
+    "Consult an adult",
+    "Like it",
+    "Tag friends"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Using ICT tools properly requires users to act with ..................",
+   "choices": [
+    "Careless behavior",
+    "Non-stop usage",
+    "Wisdom and ethics",
+    "Total isolation"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Interactive visual slide presentations for school are created using ....",
+   "choices": [
+    "PowerPoint",
+    "Excel",
+    "GPS",
+    "Scanner"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Spending too many continuous hours looking at screens leads to ....",
+   "choices": [
+    "Sharp eyesight",
+    "Physical fitness",
+    "Better hearing",
+    "Eye strain"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "When publishing information online, digital ethics require you to .......",
+   "choices": [
+    "Cite sources",
+    "Steal data",
+    "Hide facts",
+    "Delete references"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Permission",
+    "Blocked",
+    "Headaches",
+    "Google",
+    "Responsible"
+   ],
+   "text": "Always ask for .................. before tagging classmates in your posts.",
+   "answer": "Permission"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Permission",
+    "Blocked",
+    "Headaches",
+    "Google",
+    "Responsible"
+   ],
+   "text": "Never visit .............. websites because they contain inappropriate material.",
+   "answer": "Blocked"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Permission",
+    "Blocked",
+    "Headaches",
+    "Google",
+    "Responsible"
+   ],
+   "text": "Staring at screens for long periods causes eye fatigue and ..............",
+   "answer": "Headaches"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Permission",
+    "Blocked",
+    "Headaches",
+    "Google",
+    "Responsible"
+   ],
+   "text": "Search answers provided by .................. are not always 100% accurate.",
+   "answer": "Google"
+  },
+  {
+   "id": "w9-t1-1",
+   "source": "Weekly Assessment - Week 9, First Test",
+   "type": "tf",
+   "text": "You can mention your friend in social media by using (Tag) feature",
+   "answer": true
+  },
+  {
+   "id": "w9-t1-2",
+   "source": "Weekly Assessment - Week 9, First Test",
+   "type": "tf",
+   "text": "It isn’t important to credit sources when share on social media",
+   "answer": false
+  },
+  {
+   "id": "w9-t2-1",
+   "source": "Weekly Assessment - Week 9, Second Test",
+   "type": "tf",
+   "text": "You can get eye strain and headaches from using the devices too long",
+   "answer": true
+  },
+  {
+   "id": "w9-t2-2",
+   "source": "Weekly Assessment - Week 9, Second Test",
+   "type": "tf",
+   "text": "You can post information about your friends on social media without their permission.",
+   "answer": false
+  },
+  {
+   "id": "w9-t3-1",
+   "source": "Weekly Assessment - Week 9, Third Test",
+   "type": "tf",
+   "text": "You must use ICT tools in an ethical way",
+   "answer": true
+  },
+  {
+   "id": "w9-t3-2",
+   "source": "Weekly Assessment - Week 9, Third Test",
+   "type": "tf",
+   "text": "You must credit the sources when share information on the internet.",
+   "answer": true
+  },
+  {
+   "id": "w9-hw-1",
+   "source": "Weekly Assessment - Week 9, Homework",
+   "type": "mcq",
+   "text": "……………… is from the negative effects of using ICT tools",
+   "choices": [
+    "Get the information easily",
+    "Connect with friends in any time and place",
+    "Strain eyes and headache",
+    "Read the news"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "w9-hw-2",
+   "source": "Weekly Assessment - Week 9, Homework",
+   "type": "mcq",
+   "text": "……………….. is feature used to mention one of your friends in social media",
+   "choices": [
+    "Tag",
+    "Send",
+    "Share",
+    "Like"
+   ],
+   "answer": 0
+  }
+ ],
+ "notes": [
+  "Unused choices Break (Model 1 Q3) and Responsible (Model 2 Q3) treated as distractors.",
+  "Week 9 Class Evaluation is an activity; not scored."
+ ]
+}

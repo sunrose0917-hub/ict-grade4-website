@@ -1,0 +1,452 @@
+{
+ "id": 1,
+ "unit": "Unit 1: The Role of ICT in Our Lives",
+ "title": "Lesson 1: Scientific Exploration Tools",
+ "pages": "Booklet pp. 3-6; Weekly Assessment Week 1 and Week 7 (Homework Q1)",
+ "status": {
+  "questions_extracted": "Complete",
+  "answers_verified": "Complete",
+  "summary": "Complete",
+  "final_review": "Complete",
+  "approval": "Approved (booklet Models 1-2 + Week 1 weekly questions); open items noted in notes"
+ },
+ "summary": [
+  {
+   "heading": "What do explorers do?",
+   "points": [
+    "Explorers use technology to look for buried things under the ground.",
+    "They look for **minerals**, **antiquities** (very old objects) and **treasures**."
+   ]
+  },
+  {
+   "heading": "Tools above the ground",
+   "points": [
+    "Used to find possible sites before digging.",
+    "**Satellites** take high-up photos that cover wide areas.",
+    "**Drones** are aircraft with no pilot. They take close, detailed photos of faraway or hard-to-reach historical sites.",
+    "Example: archaeologists use a drone to photograph ancient temple ruins and map the area before digging.",
+    "**Global Positioning System (GPS)** is used to find places and go to places you want to visit. It connects directly to **satellites**.",
+    "Example: using Google Maps on a tablet to find a dig site in the desert."
+   ]
+  },
+  {
+   "heading": "Tools below the ground",
+   "points": [
+    "Explorers find objects without digging randomly.",
+    "**Ground-Penetrating Radar (GPR)** uses radar pulses to find buried objects, both metal and non-metal. Example: old brick walls or wooden coffins under deep sand.",
+    "**Magnetometer** measures the **magnetic field**. It is used to find underground **metals**, like coins or old iron tools. Example: scanning soil to find ancient metal coins.",
+    "**Rover C4 device** finds buried objects and metals. It makes **3D images** of the scanned area and shows the exact place and possible **depth** of buried targets. Example: a 3D depth map of an underground room before safe digging."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "A magnetometer is used to measure magnetic fields to locate metals.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Drones cannot be used to take photographs for scientific exploration.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "The Global Positioning System (GPS) operates by connecting to satellites.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "The Rover C4 device creates only 2D images of the scanned area.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Scientists use Ground-Penetrating Radar to detect objects buried underground.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The Global Positioning System (GPS) is used for ..................",
+   "choices": [
+    "Measuring magnetic fields",
+    "Creating 3D images",
+    "Reaching locations via satellites",
+    "Drilling underground wells"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "The device that measures magnetic fields to detect metals is the .....",
+   "choices": [
+    "Ground-Penetrating Radar",
+    "Drone",
+    "Rover C4 device",
+    "Magnetometer"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "To determine the depth of potential targets and create 3D images, we use the ..................",
+   "choices": [
+    "Rover C4",
+    "GPS",
+    "Magnetometer",
+    "Standard screen"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Tools like satellites and drones are used to obtain ..................",
+   "choices": [
+    "Underground sounds",
+    "Images of exploration sites",
+    "Rare minerals",
+    "New computers"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Scientists search for buried underground items such as ..................",
+   "choices": [
+    "Minerals, antiquities, and treasures",
+    "Drones",
+    "GPS devices",
+    "Accounting software"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "GPS",
+    "Satellites",
+    "GPR",
+    "Minerals",
+    "3D"
+   ],
+   "text": "You can obtain exploration images using drones and ..................",
+   "answer": "Satellites"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "GPS",
+    "Satellites",
+    "GPR",
+    "Minerals",
+    "3D"
+   ],
+   "text": "The .................. system helps locate places you want to visit.",
+   "answer": "GPS"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "GPS",
+    "Satellites",
+    "GPR",
+    "Minerals",
+    "3D"
+   ],
+   "text": "A magnetometer is used to find underground ..................",
+   "answer": "Minerals"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "GPS relies on Ground-Penetrating Radar to navigate to places.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Buried treasures and antiquities can be found using dedicated technological tools.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "The Rover C4 device allows users to know the depth of potential targets.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "The magnetometer is used to locate non-metallic objects only.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Satellites and drones provide images that assist in scientific discoveries.",
+   "answer": true
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "To locate buried objects beneath the soil, scientists use the .............",
+   "choices": [
+    "Magnetometer",
+    "Ground-Penetrating Radar",
+    "GPS system",
+    "Data processor"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The means that connects to satellites to determine locations is the ..",
+   "choices": [
+    "Rover C4 device",
+    "Magnetometer",
+    "GPS system",
+    "Speaker"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Archaeologists use technology above and below ground to .........",
+   "choices": [
+    "Write articles only",
+    "Shut down electronic devices",
+    "Manufacture satellites",
+    "Conduct surveys and search for relics"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "The device that displays 3D images of the scanned area is the.........",
+   "choices": [
+    "Rover C4",
+    "Magnetometer",
+    "Computer printer",
+    "Ground-Penetrating Radar"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Explorers rely on GPS before searching underground using .............",
+   "choices": [
+    "Speakers and touchscreens",
+    "Magnetometers and Radars",
+    "Mouse and sound tech",
+    "Keyboards and software"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "3d",
+    "Magnetic",
+    "Underground",
+    "Rover C4",
+    "Location tracking"
+   ],
+   "text": "A magnetometer is a device that measures the .................. field.",
+   "answer": "Magnetic"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "3d",
+    "Magnetic",
+    "Underground",
+    "Rover C4",
+    "Location tracking"
+   ],
+   "text": "Scientists start searching .................. using radar and magnetometers.",
+   "answer": "Underground"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "3d",
+    "Magnetic",
+    "Underground",
+    "Rover C4",
+    "Location tracking"
+   ],
+   "text": ".......... device is used to detect objects and create site images.",
+   "answer": "Rover C4"
+  },
+  {
+   "id": "w1-t1-1",
+   "source": "Weekly Assessment - Week 1, First Test",
+   "type": "mcq",
+   "text": "The ……………… Device is used to discover coins under the ground.",
+   "choices": [
+    "satellite",
+    "ground positioning system (GPS)",
+    "drone",
+    "ground penetrating radar"
+   ],
+   "answer": 3,
+   "flag": "Booklet says the magnetometer finds coins, but it is not a choice; GPR is the only underground tool offered."
+  },
+  {
+   "id": "w1-t1-2",
+   "source": "Weekly Assessment - Week 1, First Test",
+   "type": "mcq",
+   "text": "The ………… depends on satellites to determine the places of things.",
+   "choices": [
+    "magnetometer",
+    "ground penetrating radar",
+    "drone",
+    "ground positioning system (GPS)"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w1-t2-1",
+   "source": "Weekly Assessment - Week 1, Second Test",
+   "type": "mcq",
+   "text": "You can take photos by using ………………",
+   "choices": [
+    "magnetometer",
+    "ground positioning system (GPS)",
+    "ground penetrating radar",
+    "drone"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w1-t2-2",
+   "source": "Weekly Assessment - Week 1, Second Test",
+   "type": "mcq",
+   "text": "You can use ……………… to discover magnetic things buried under the ground.",
+   "choices": [
+    "ground penetrating radar",
+    "satellite",
+    "drone",
+    "magnetometer"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w1-t3-1",
+   "source": "Weekly Assessment - Week 1, Third Test",
+   "type": "mcq",
+   "text": "Ground positioning system (GPS) depends on …………….. to determine places and locations.",
+   "choices": [
+    "magnetometer",
+    "ground penetrating radar",
+    "drone",
+    "satellite"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w1-t3-2",
+   "source": "Weekly Assessment - Week 1, Third Test",
+   "type": "mcq",
+   "text": "You can use ……………… to determine things under the ground.",
+   "choices": [
+    "drone",
+    "photography",
+    "ground positioning system (GPS)",
+    "ground penetrating radar"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w1-hw-1",
+   "source": "Weekly Assessment - Week 1, Homework",
+   "type": "mcq",
+   "text": "The ground positioning system (GPS) depends on ………….. to determine places and locations.",
+   "choices": [
+    "magnetometer",
+    "ground positioning system (GPS)",
+    "drone",
+    "satellite"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w1-hw-2",
+   "source": "Weekly Assessment - Week 1, Homework",
+   "type": "mcq",
+   "text": "The archaeologists depend on …………… to search for metals under the ground.",
+   "choices": [
+    "drone",
+    "photography",
+    "ground positioning system (GPS)",
+    "magnetometer"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "w7-hw-1",
+   "source": "Weekly Assessment - Week 7, Homework",
+   "type": "mcq",
+   "text": "The magnetometer depend on …………………to discover objects buried under the ground",
+   "choices": [
+    "ground penetrating radar (GPR)",
+    "satellite",
+    "drone",
+    "magnetic fields"
+   ],
+   "answer": 3,
+   "flag": "Teacher's model answer crosses out printed option d (magnetometer) and writes 'magnetic fields'; teacher confirmed keeping 'magnetic fields'."
+  }
+ ],
+ "notes": [
+  "Booklet Model 2, Question 3 item 4 is cut off in the scan and is NOT included (awaiting clearer scan).",
+  "Week 7 Homework Q1 added: option d corrected to 'magnetic fields' per teacher's model answer and confirmation.",
+  "Week 7 Homework Q1 added; option d shown as 'magnetic fields' per teacher decision (model answer crossed out 'magnetometer' and wrote 'magnetic fields')."
+ ]
+}

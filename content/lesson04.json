@@ -1,0 +1,455 @@
+{
+ "id": 4,
+ "unit": "Unit 1: The Role of ICT in Our Lives",
+ "title": "Lesson 4: Assistive Technology",
+ "pages": "Booklet pp. 15-18; Weekly Assessment Week 4, Week 5 (Second Test Q1), Week 7 (Third Test Q1)",
+ "status": {
+  "approval": "Approved"
+ },
+ "summary": [
+  {
+   "heading": "What is assistive technology?",
+   "points": [
+    "Devices and software that help **people of determination** (people with special needs).",
+    "They help them do daily tasks **by themselves**, **communicate** well, and overcome physical or sensory challenges."
+   ]
+  },
+  {
+   "heading": "Screen magnification software",
+   "points": [
+    "Makes everything on the screen **bigger**: text, icons and pictures.",
+    "Helps people with **low vision** (visual impairment)."
+   ]
+  },
+  {
+   "heading": "Speech synthesizers (text-to-speech)",
+   "points": [
+    "Change written text into clear **spoken voice**.",
+    "Help **non-verbal** people talk with others.",
+    "Also help visually impaired users listen to written text."
+   ]
+  },
+  {
+   "heading": "Medical hearing aids",
+   "points": [
+    "Make sounds **louder** for people with **hearing loss**.",
+    "Smart hearing aids connect **wirelessly to smartphones**. Users change the sound level with a mobile app."
+   ]
+  },
+  {
+   "heading": "Specialized sports equipment",
+   "points": [
+    "Helps people with missing limbs or movement difficulties play sports safely.",
+    "Examples: **tricycles** moved by hands, and balls with a **bell or beeper inside**. The balls **make sounds** so visually impaired players can follow them."
+   ]
+  },
+  {
+   "heading": "Prosthetics and adaptive devices",
+   "points": [
+    "**Replace missing body parts** (legs or arms).",
+    "Help users walk, climb stairs and do everyday tasks."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b1-q1-1",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Assistive technology helps people with determination perform daily tasks.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-2",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Screen magnification software helps people with hearing impairment.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-3",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Modern medical hearing aids can connect to smartphones.",
+   "answer": true
+  },
+  {
+   "id": "b1-q1-4",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Speech synthesizers convert spoken voice into physical paper.",
+   "answer": false
+  },
+  {
+   "id": "b1-q1-5",
+   "source": "Booklet - Model 1, Question 1",
+   "type": "tf",
+   "text": "Prosthetic limbs help individuals who lost limbs move easily.",
+   "answer": true
+  },
+  {
+   "id": "b1-q2-1",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Magnifying text and images on screen helps users with ..................",
+   "choices": [
+    "Hearing loss",
+    "Mobility issues",
+    "Speech difficulties",
+    "Visual impairment"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b1-q2-2",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Converting written text into audible spoken words is done by ............",
+   "choices": [
+    "Speech synthesizers",
+    "Printers",
+    "Keyboards",
+    "Scanners"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b1-q2-3",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Prosthetic limbs help individuals with lost limbs to ..................",
+   "choices": [
+    "Type text",
+    "Listen to music",
+    "Walk and climb stairs",
+    "Browse internet"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b1-q2-4",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Sports equipment for visually impaired athletes includes balls that emit ..................",
+   "choices": [
+    "Lights",
+    "Sounds",
+    "Heat",
+    "Colors"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q2-5",
+   "source": "Booklet - Model 1, Question 2",
+   "type": "mcq",
+   "text": "Modern medical hearing aids are characterized by connecting to ....",
+   "choices": [
+    "Printers",
+    "Smartphones",
+    "Scanners",
+    "Keyboards"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b1-q3-1",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Determination",
+    "limbs",
+    "Magnification",
+    "Speech Synthesizer",
+    "Hearing"
+   ],
+   "text": "Assistive technology serves people of .............. to improve daily life.",
+   "answer": "Determination"
+  },
+  {
+   "id": "b1-q3-2",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Determination",
+    "limbs",
+    "Magnification",
+    "Speech Synthesizer",
+    "Hearing"
+   ],
+   "text": "People with visual impairment benefit from screen ............ software.",
+   "answer": "Magnification"
+  },
+  {
+   "id": "b1-q3-3",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Determination",
+    "limbs",
+    "Magnification",
+    "Speech Synthesizer",
+    "Hearing"
+   ],
+   "text": "Non-verbal individuals communicate using a ...................",
+   "answer": "Speech Synthesizer"
+  },
+  {
+   "id": "b1-q3-4",
+   "source": "Booklet - Model 1, Question 3",
+   "type": "fill",
+   "bank": [
+    "Determination",
+    "limbs",
+    "Magnification",
+    "Speech Synthesizer",
+    "Hearing"
+   ],
+   "text": "Medical hearing aids assist users facing .................. difficulties.",
+   "answer": "Hearing"
+  },
+  {
+   "id": "b2-q1-1",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Assistive tools include both software and specialized sports gear.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-2",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Sound-emitting balls allow visually impaired individuals to engage in sports.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-3",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Screen magnification tools enlarge words for clearer reading.",
+   "answer": true
+  },
+  {
+   "id": "b2-q1-4",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Modern hearing aids cannot connect to mobile phone applications.",
+   "answer": false
+  },
+  {
+   "id": "b2-q1-5",
+   "source": "Booklet - Model 2, Question 1",
+   "type": "tf",
+   "text": "Speech synthesizers assist non-verbal people in expressing thoughts verbally.",
+   "answer": true
+  },
+  {
+   "id": "b2-q2-1",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Technology converting written words to spoken audio for non-verbal users is ...",
+   "choices": [
+    "Radar",
+    "GPS",
+    "Spreadsheet",
+    "Speech synthesizer"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "b2-q2-2",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Individuals with hearing difficulties rely on ..................",
+   "choices": [
+    "Medical hearing aids",
+    "Screen magnifiers",
+    "Computer mice",
+    "Keyboards"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2-q2-3",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Tricycles serve as assistive equipment for people with .................. disabilities.",
+   "choices": [
+    "Hearing",
+    "Visual",
+    "Motor",
+    "Speech"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-4",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Screen magnification software enlarges .................. on monitors.",
+   "choices": [
+    "Sounds",
+    "Physical papers",
+    "Text and images",
+    "Hardware size"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b2-q2-5",
+   "source": "Booklet - Model 2, Question 2",
+   "type": "mcq",
+   "text": "Prosthetic limbs are assistive solutions designed for ..................",
+   "choices": [
+    "Blind users",
+    "Amputees",
+    "Deaf users",
+    "Non-verbal users"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b2-q3-1",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Assistive",
+    "practice",
+    "Visual",
+    "Smartphones",
+    "Sound"
+   ],
+   "text": "Special software and hardware designed for special needs are called .................. tools.",
+   "answer": "Assistive"
+  },
+  {
+   "id": "b2-q3-2",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Assistive",
+    "practice",
+    "Visual",
+    "Smartphones",
+    "Sound"
+   ],
+   "text": "Users suffering from .................. impairment use screen enlarge tools.",
+   "answer": "Visual"
+  },
+  {
+   "id": "b2-q3-3",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Assistive",
+    "practice",
+    "Visual",
+    "Smartphones",
+    "Sound"
+   ],
+   "text": "Medical hearing aids can pair wirelessly with ...................",
+   "answer": "Smartphones"
+  },
+  {
+   "id": "b2-q3-4",
+   "source": "Booklet - Model 2, Question 3",
+   "type": "fill",
+   "bank": [
+    "Assistive",
+    "practice",
+    "Visual",
+    "Smartphones",
+    "Sound"
+   ],
+   "text": "Speech synthesizers output written text as spoken ...................",
+   "answer": "Sound"
+  },
+  {
+   "id": "w4-t1-1",
+   "source": "Weekly Assessment - Week 4, First Test",
+   "type": "tf",
+   "text": "Assistive technology allows people of determination in their daily tasks",
+   "answer": true
+  },
+  {
+   "id": "w4-t1-2",
+   "source": "Weekly Assessment - Week 4, First Test",
+   "type": "tf",
+   "text": "Hearing aids help people who have poor vision",
+   "answer": false
+  },
+  {
+   "id": "w4-t2-1",
+   "source": "Weekly Assessment - Week 4, Second Test",
+   "type": "tf",
+   "text": "Assistive technology helps people of determination to discover places around the world",
+   "answer": false
+  },
+  {
+   "id": "w4-t2-2",
+   "source": "Weekly Assessment - Week 4, Second Test",
+   "type": "tf",
+   "text": "Screen magnification software help people with trouble hearing to interact with computer",
+   "answer": false
+  },
+  {
+   "id": "w4-t3-1",
+   "source": "Weekly Assessment - Week 4, Third Test",
+   "type": "tf",
+   "text": "People of determination use assistive technology in their daily life",
+   "answer": true
+  },
+  {
+   "id": "w4-t3-2",
+   "source": "Weekly Assessment - Week 4, Third Test",
+   "type": "tf",
+   "text": "Alternative communication software helps people of determination to communicate verbally and linguistically.",
+   "answer": true
+  },
+  {
+   "id": "w4-hw-1",
+   "source": "Weekly Assessment - Week 4, Homework",
+   "type": "mcq",
+   "text": "The ……………….. help poor vision for deal with and zoom the screen",
+   "choices": [
+    "hearing aids",
+    "Screen magnification software",
+    "sporting tools",
+    "alternative communication software"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "w4-hw-2",
+   "source": "Weekly Assessment - Week 4, Homework",
+   "type": "mcq",
+   "text": "The …………. helps people with trouble hearing",
+   "choices": [
+    "hearing aids",
+    "keyboard",
+    "printer",
+    "Screen magnification software"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "w5-t2-1",
+   "source": "Weekly Assessment - Week 5, Second Test",
+   "type": "tf",
+   "text": "The assistive technology helps people of determination to discover many places around the world",
+   "answer": false
+  },
+  {
+   "id": "w7-t3-1",
+   "source": "Weekly Assessment - Week 7, Third Test",
+   "type": "tf",
+   "text": "Magnification screen allows trouble hearing people to use the computer.",
+   "answer": false
+  }
+ ],
+ "notes": [
+  "Model 2 Q3 may have a hidden 5th item (unused choice 'practice'); not included.",
+  "Booklet's speech synthesizer example is cut off; omitted from summary.",
+  "Week 5 general questions (First Test Q1, Third Test Q1) to be placed later."
+ ]
+}
